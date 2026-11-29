@@ -46,3 +46,48 @@ Buffer check: only 4 posts / 3 views in the last 14 days, too early to tell whic
    - Hook: "Day 1 of 24: one money lesson a day until Christmas. Today: ..."
    - Why now: starts Dec 1; a numbered daily countdown gives people a reason to come back and binge, and each day can be cut from existing course episodes.
    - Hashtags: #24DaysOfMoney #MoneyAdvent #InvestingForBeginners #ZeroToInvestor
+
+## 2026-11-29
+
+Buffer check (last 14 days): still tiny numbers. Best post = EP1 Instagram Reel (156 views, 151 reach) but average watch time only about 2.6 s; EP1 YouTube Short 29 views; this week's market recaps 0-4 views. Lesson: the question-style opener ("Did you know you own a piece of the company?") loses people in the first seconds, so these ideas open with a concrete claim or number on screen in frame 1.
+
+### Long-form episodes (7-8 min)
+
+1. **Why Almost Every Fund Manager Loses to the Index**
+   - Hook: "Over 10 years, nearly 98% of euro global stock funds did worse than a simple index."
+   - Why now: SPIVA Europe Mid-Year 2026 just came out; answers the "should I pay a pro or buy an index ETF?" question with data (EUR Global Equity 97.65%, Europe Equity 96.55% underperformed over 10 years). Not covered by EP10 (that one is the behaviour gap).
+   - Hashtags: #IndexFunds #ETF #ActiveVsPassive #InvestingForBeginners #ZeroToInvestor
+   - Source: S&P DJI, SPIVA Europe Mid-Year 2026, Report 1a: https://www.spglobal.com/spdji/en/documents/spiva/spiva-europe-mid-year-2026.pdf
+
+2. **Buying US Stocks in Euros: Currency Risk Explained**
+   - Hook: "Your US stock can rise and you can still lose money. The reason is the exchange rate."
+   - Why now: many beginners' first ETF holds US stocks (EP26 = S&P 500 vs World), but FX risk, hedged vs unhedged ETFs and why rate gaps move currencies haven't been explained; Fed hikes are back in the news. Use a worked example, no forecasts.
+   - Hashtags: #CurrencyRisk #ETF #EuroInvesting #InvestingForBeginners
+
+### Shorts / TikToks (60-80 s)
+
+3. **Only 4% of Stocks Made All the Money** (evergreen money fact)
+   - Hook: "Slightly more than 4% of US stocks since 1926 created all the net wealth in the stock market."
+   - Why now: a shocking, shareable stat that explains why diversification beats hunting for the next winner (global follow-up: 2.39% of 63,785 firms created all net wealth 1990-2020).
+   - Hashtags: #MoneyFacts #StockMarket #Diversification #InvestingForBeginners
+   - Sources: Bessembinder via ASU W. P. Carey: https://blogs.wpcarey.asu.edu/20240805-asu-study-stock-market-winners-uncovers-some-surprises ; Morningstar: https://www.morningstar.com.au/insights/stocks/233587/only-24-of-companies-deliver-all-net-shareholder-wealth
+
+4. **What a Fed Rate Hike Does to Your Wallet** (this week's news)
+   - Hook: "The Fed raised rates in September for the first time since July 2023. Markets expect another on December 9."
+   - Why now: Dec 8-9 FOMC; prediction markets price a 25bp hike at about 94.5%. Personal angle (savings rates, credit cards, mortgages, bonds) is different from EP15 (rates vs stocks) and the dot-plot idea. Post Dec 9-10, after the decision, and update the hook to what actually happened.
+   - Hashtags: #FederalReserve #InterestRates #RateHike #PersonalFinance #InvestingForBeginners
+   - Sources: Forbes, Sept 16 2026: https://www.forbes.com/sites/fionariley/2026/09/16/fed-raises-interest-rates-for-first-time-in-three-years-as-inflation-stays-high-clashing-with-trump/ ; Rio Times week ahead (Polymarket odds, meeting dates): https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026
+
+5. **Why One CEO Can Move a Giant Stock** (this week's news)
+   - Hook: "On November 23, Nvidia's board unanimously brought back Jensen Huang as CEO."
+   - Why now: the Huang return was the story behind last week's chip rebound; teaches "key person risk", what a board does and why markets react to leadership news. Stay neutral: no view on the stock, no speculation about the board's investigation.
+   - Hashtags: #Nvidia #StockMarketNews #KeyPersonRisk #InvestingForBeginners
+   - Source: Nvidia 8-K press release, Nov 23 2026: https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm
+
+### Series / format
+
+6. **Ranked: 5 to 1** (weekly countdown)
+   - Hook: "5 money myths beginners believe, ranked. Number 1 costs the most."
+   - Why now: countdowns that save the best for last are one of the top money formats on TikTok/Instagram this week (Volume's own tracking, not independently verified), and a countdown keeps people watching past the first seconds, which is exactly where our clips lose them. Each item is backed by a fact from an existing episode; ends on a pointer to the full lesson.
+   - Hashtags: #Ranked #MoneyMyths #InvestingForBeginners #ZeroToInvestor
+   - Source (format trend): https://tryvolume.app/working/money
