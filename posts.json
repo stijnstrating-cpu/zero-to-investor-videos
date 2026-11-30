@@ -1,8 +1,7 @@
 {
  "channels": {
   "youtube": "6845bbe996c4a3baf2ff7653",
-  "tiktok": "6b0883268541f09ecbb4a5a9",
-  "instagram": "6b094aab8541f09ecbbf1dc1"
+  "tiktok": "6b0883268541f09ecbb4a5a9"
  },
  "organization": "672ccbcb2d5181cba9868216",
  "already_scheduled_on_2026_11_26": [
@@ -34,18 +33,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "What Is a Stock? What You're ACTUALLY Buying (Beginner Guide)"
-   }
-  },
-  {
-   "id": "ig-reel-1",
-   "ep": 1,
-   "channel": "instagram",
-   "dueAt": "2026-11-27T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips/ZTI_Clip_EP1.mp4",
-   "text": "What Is a Stock? What You're ACTUALLY Buying (Beginner Guide). Did you know you own a piece of the company? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -84,18 +71,6 @@
    }
   },
   {
-   "id": "ig-reel-2",
-   "ep": 2,
-   "channel": "instagram",
-   "dueAt": "2026-11-29T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP2.mp4",
-   "text": "How the Stock Market Works: What Happens When You Press BUY. Have you ever placed an order? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-2",
    "ep": 2,
    "channel": "tiktok",
@@ -128,18 +103,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "How to Buy Your First Stock (Step by Step for Beginners)"
-   }
-  },
-  {
-   "id": "ig-reel-3",
-   "ep": 3,
-   "channel": "instagram",
-   "dueAt": "2026-12-01T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP3.mp4",
-   "text": "How to Buy Your First Stock (Step by Step for Beginners). Have you bought your first stock yet? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -178,18 +141,6 @@
    }
   },
   {
-   "id": "ig-reel-4",
-   "ep": 4,
-   "channel": "instagram",
-   "dueAt": "2026-12-03T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP4.mp4",
-   "text": "ETFs Explained: Buy 500 Companies in One Click. What if you could buy 500 companies, with a single click? Do you own an ETF yet? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #etf",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-4",
    "ep": 4,
    "channel": "tiktok",
@@ -222,18 +173,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "Revenue vs Profit: How Companies Really Make Money"
-   }
-  },
-  {
-   "id": "ig-reel-5",
-   "ep": 5,
-   "channel": "instagram",
-   "dueAt": "2026-12-05T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP5.mp4",
-   "text": "Revenue vs Profit: How Companies Really Make Money. Which number do you check first? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -272,18 +211,6 @@
    }
   },
   {
-   "id": "ig-reel-6",
-   "ep": 6,
-   "channel": "instagram",
-   "dueAt": "2026-12-07T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP6.mp4",
-   "text": "Financial Statements Explained: Why Cash Beats Profit. Cash or profit: which matters more to you? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-6",
    "ep": 6,
    "channel": "tiktok",
@@ -316,18 +243,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "Why a $1,000 Stock Can Be Cheaper Than a $10 Stock"
-   }
-  },
-  {
-   "id": "ig-reel-7",
-   "ep": 7,
-   "channel": "instagram",
-   "dueAt": "2026-12-09T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP7.mp4",
-   "text": "Why a $1,000 Stock Can Be Cheaper Than a $10 Stock. Is a stock that costs $10 cheap? Which ratio do you use? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #valuation",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -366,18 +281,6 @@
    }
   },
   {
-   "id": "ig-reel-8",
-   "ep": 8,
-   "channel": "instagram",
-   "dueAt": "2026-12-11T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP8.mp4",
-   "text": "How to Value a Stock: DCF Explained Simply. Ever tried valuing a company? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #dcf",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-8",
    "ep": 8,
    "channel": "tiktok",
@@ -410,18 +313,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "How to Research a Stock in 8 Steps (Beginner Checklist)"
-   }
-  },
-  {
-   "id": "ig-reel-9",
-   "ep": 9,
-   "channel": "instagram",
-   "dueAt": "2026-12-13T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP9.mp4",
-   "text": "How to Research a Stock in 8 Steps (Beginner Checklist). How do you research a stock? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -460,18 +351,6 @@
    }
   },
   {
-   "id": "ig-reel-10",
-   "ep": 10,
-   "channel": "instagram",
-   "dueAt": "2026-12-15T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP10.mp4",
-   "text": "Why Most Investors Underperform Their Own Funds. Here's an uncomfortable truth. Ever sold in a panic? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-10",
    "ep": 10,
    "channel": "tiktok",
@@ -504,18 +383,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "10 Beginner Investing Mistakes That Cost You Money"
-   }
-  },
-  {
-   "id": "ig-reel-11",
-   "ep": 11,
-   "channel": "instagram",
-   "dueAt": "2026-12-17T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP11.mp4",
-   "text": "10 Beginner Investing Mistakes That Cost You Money. Almost every investor makes the same mistakes when they start. Which mistake have you made? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -554,18 +421,6 @@
    }
   },
   {
-   "id": "ig-reel-12",
-   "ep": 12,
-   "channel": "instagram",
-   "dueAt": "2026-12-19T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP12.mp4",
-   "text": "How to Build Your First Investment Portfolio (Step by Step). This is it. What is in your first portfolio? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-12",
    "ep": 12,
    "channel": "tiktok",
@@ -598,18 +453,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "Compound Interest: She Invested 3x Less and Ended With More"
-   }
-  },
-  {
-   "id": "ig-reel-13",
-   "ep": 13,
-   "channel": "instagram",
-   "dueAt": "2026-12-21T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP13.mp4",
-   "text": "Compound Interest: She Invested 3x Less and Ended With More. Two friends both invest two hundred euros a month. When did you start investing? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #compoundinterest",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -648,18 +491,6 @@
    }
   },
   {
-   "id": "ig-reel-14",
-   "ep": 14,
-   "channel": "instagram",
-   "dueAt": "2026-12-23T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP14.mp4",
-   "text": "Dividends Explained: Why a Dividend Is NOT Free Money. Do you invest for dividends? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #dividends",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-14",
    "ep": 14,
    "channel": "tiktok",
@@ -692,18 +523,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "How Interest Rates & Inflation Move the Stock Market"
-   }
-  },
-  {
-   "id": "ig-reel-15",
-   "ep": 15,
-   "channel": "instagram",
-   "dueAt": "2026-12-25T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP15.mp4",
-   "text": "How Interest Rates & Inflation Move the Stock Market. Do interest rates scare you? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #inflation",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -742,18 +561,6 @@
    }
   },
   {
-   "id": "ig-reel-16",
-   "ep": 16,
-   "channel": "instagram",
-   "dueAt": "2026-12-27T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP16.mp4",
-   "text": "Why a Stock Split Changes Nothing (But Dilution Does). Do stock splits matter to you? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-16",
    "ep": 16,
    "channel": "tiktok",
@@ -786,18 +593,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "Growth vs Value Investing: Which Style Fits You?"
-   }
-  },
-  {
-   "id": "ig-reel-17",
-   "ep": 17,
-   "channel": "instagram",
-   "dueAt": "2026-12-29T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP17.mp4",
-   "text": "Growth vs Value Investing: Which Style Fits You?. There are two famous ways to find great investments. Growth or value: which are you? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -836,18 +631,6 @@
    }
   },
   {
-   "id": "ig-reel-18",
-   "ep": 18,
-   "channel": "instagram",
-   "dueAt": "2026-12-31T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP18.mp4",
-   "text": "7 Red Flags of Investment Scams Every Beginner Must Know. Ever seen a scam like this? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-18",
    "ep": 18,
    "channel": "tiktok",
@@ -880,18 +663,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "Why Stocks Fall After Great Earnings (How to Read Earnings)"
-   }
-  },
-  {
-   "id": "ig-reel-19",
-   "ep": 19,
-   "channel": "instagram",
-   "dueAt": "2027-01-02T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP19.mp4",
-   "text": "Why Stocks Fall After Great Earnings (How to Read Earnings). A company reports record revenue. Do you check earnings reports? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -930,18 +701,6 @@
    }
   },
   {
-   "id": "ig-reel-20",
-   "ep": 20,
-   "channel": "instagram",
-   "dueAt": "2027-01-04T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP20.mp4",
-   "text": "Bonds Explained: Why Bond Prices Fall When Rates Rise. When most people think about investing, they think about stocks. Do you own any bonds? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #bonds",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-20",
    "ep": 20,
    "channel": "tiktok",
@@ -974,18 +733,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "Every Major Stock Market Crash (And How Long Recovery Took)"
-   }
-  },
-  {
-   "id": "ig-reel-21",
-   "ep": 21,
-   "channel": "instagram",
-   "dueAt": "2027-01-06T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP21.mp4",
-   "text": "Every Major Stock Market Crash (And How Long Recovery Took). On October 19, 1987, the Dow Jones fell 22.6%. Did you live through a crash? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarketcrash",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -1024,18 +771,6 @@
    }
   },
   {
-   "id": "ig-reel-22",
-   "ep": 22,
-   "channel": "instagram",
-   "dueAt": "2027-01-08T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP22.mp4",
-   "text": "Good News Is Bad News? How CPI & Jobs Data Move Stocks. Do you watch the CPI report? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-22",
    "ep": 22,
    "channel": "tiktok",
@@ -1068,18 +803,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "Cyclical vs Defensive Stocks: Who Wins in a Recession?"
-   }
-  },
-  {
-   "id": "ig-reel-23",
-   "ep": 23,
-   "channel": "instagram",
-   "dueAt": "2027-01-10T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP23.mp4",
-   "text": "Cyclical vs Defensive Stocks: Who Wins in a Recession?. When the economy is booming, some stocks fly. Cyclical or defensive: which do you prefer? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -1118,18 +841,6 @@
    }
   },
   {
-   "id": "ig-reel-24",
-   "ep": 24,
-   "channel": "instagram",
-   "dueAt": "2027-01-12T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP24.mp4",
-   "text": "Economic Moats: Buffett's Favourite Investing Idea, Explained. Which company has the best moat? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-24",
    "ep": 24,
    "channel": "tiktok",
@@ -1162,18 +873,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "How to Read an Annual Report (10-K) Without Getting Lost"
-   }
-  },
-  {
-   "id": "ig-reel-25",
-   "ep": 25,
-   "channel": "instagram",
-   "dueAt": "2027-01-14T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP25.mp4",
-   "text": "How to Read an Annual Report (10-K) Without Getting Lost. Ever read an annual report? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -1212,18 +911,6 @@
    }
   },
   {
-   "id": "ig-reel-26",
-   "ep": 26,
-   "channel": "instagram",
-   "dueAt": "2027-01-16T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP26.mp4",
-   "text": "S&P 500 or World ETF? Which Should Beginners Buy?. S&P 500 or world ETF: which do you pick? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #sp500",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-26",
    "ep": 26,
    "channel": "tiktok",
@@ -1256,18 +943,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "REITs Explained: Own Real Estate Through the Stock Market"
-   }
-  },
-  {
-   "id": "ig-reel-27",
-   "ep": 27,
-   "channel": "instagram",
-   "dueAt": "2027-01-18T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP27.mp4",
-   "text": "REITs Explained: Own Real Estate Through the Stock Market. Owning real estate sounds great. REITs or a rental property? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #reits",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -1306,18 +981,6 @@
    }
   },
   {
-   "id": "ig-reel-28",
-   "ep": 28,
-   "channel": "instagram",
-   "dueAt": "2027-01-20T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP28.mp4",
-   "text": "Gold vs Bitcoin vs Stocks: The One Difference That Matters. Gold has been treasured for thousands of years. Gold, Bitcoin or stocks? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #gold",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-28",
    "ep": 28,
    "channel": "tiktok",
@@ -1350,18 +1013,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "Options Explained Simply: Why Beginners Lose Money"
-   }
-  },
-  {
-   "id": "ig-reel-29",
-   "ep": 29,
-   "channel": "instagram",
-   "dueAt": "2027-01-22T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP29.mp4",
-   "text": "Options Explained Simply: Why Beginners Lose Money. You've probably seen the screenshots online. Ever traded options? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #options",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -1400,18 +1051,6 @@
    }
   },
   {
-   "id": "ig-reel-30",
-   "ep": 30,
-   "channel": "instagram",
-   "dueAt": "2027-01-24T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP30.mp4",
-   "text": "Why GameStop Went From $20 to $480: Short Squeezes Explained. Did you hold GameStop? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #gamestop",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-30",
    "ep": 30,
    "channel": "tiktok",
@@ -1444,18 +1083,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "How to Start Investing With Little Money (Even €50 a Month)"
-   }
-  },
-  {
-   "id": "ig-reel-31",
-   "ep": 31,
-   "channel": "instagram",
-   "dueAt": "2027-01-26T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP31.mp4",
-   "text": "How to Start Investing With Little Money (Even €50 a Month). How much do you invest each month? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #savingmoney",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -1494,18 +1121,6 @@
    }
   },
   {
-   "id": "ig-reel-32",
-   "ep": 32,
-   "channel": "instagram",
-   "dueAt": "2027-01-28T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP32.mp4",
-   "text": "The Real Reason Most People Lose Money Investing: No Plan. Do you have an investing plan? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-32",
    "ep": 32,
    "channel": "tiktok",
@@ -1538,18 +1153,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "Write Your Investing Plan in 20 Minutes (1-Page Template)"
-   }
-  },
-  {
-   "id": "ig-reel-33",
-   "ep": 33,
-   "channel": "instagram",
-   "dueAt": "2027-01-30T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP33.mp4",
-   "text": "Write Your Investing Plan in 20 Minutes (1-Page Template). Have you written your plan yet? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -1588,18 +1191,6 @@
    }
   },
   {
-   "id": "ig-reel-34",
-   "ep": 34,
-   "channel": "instagram",
-   "dueAt": "2027-02-01T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP34.mp4",
-   "text": "Should You Invest Money You Need in 2 Years?. Imagine two people who both put ten thousand euros into the stock market. What are you saving for? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #savingmoney",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-34",
    "ep": 34,
    "channel": "tiktok",
@@ -1632,18 +1223,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "The Janitor Who Left $8 Million: The Power of Consistency"
-   }
-  },
-  {
-   "id": "ig-reel-35",
-   "ep": 35,
-   "channel": "instagram",
-   "dueAt": "2027-02-03T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP35.mp4",
-   "text": "The Janitor Who Left $8 Million: The Power of Consistency. Do you invest every month? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #savingmoney",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -1682,18 +1261,6 @@
    }
   },
   {
-   "id": "ig-reel-36",
-   "ep": 36,
-   "channel": "instagram",
-   "dueAt": "2027-02-05T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP36.mp4",
-   "text": "Even the Worst Market Timer Beat This Investor. Imagine you could predict the market perfectly. Would you wait for a dip? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-36",
    "ep": 36,
    "channel": "tiktok",
@@ -1726,18 +1293,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "Your Portfolio Dropped 30%. Here's What to Do Next"
-   }
-  },
-  {
-   "id": "ig-reel-37",
-   "ep": 37,
-   "channel": "instagram",
-   "dueAt": "2027-02-07T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP37.mp4",
-   "text": "Your Portfolio Dropped 30%. Here's What to Do Next. You open your investing app, and your stomach drops. What did you do in the last crash? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -1776,18 +1331,6 @@
    }
   },
   {
-   "id": "ig-reel-38",
-   "ep": 38,
-   "channel": "instagram",
-   "dueAt": "2027-02-09T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP38.mp4",
-   "text": "Why Doing Nothing Is the Best Investing Strategy. In most parts of life, working harder gets better results. How often do you check your portfolio? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-38",
    "ep": 38,
    "channel": "tiktok",
@@ -1820,18 +1363,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "How 1% in Fees Can Cost You €127,000"
-   }
-  },
-  {
-   "id": "ig-reel-39",
-   "ep": 39,
-   "channel": "instagram",
-   "dueAt": "2027-02-11T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP39.mp4",
-   "text": "How 1% in Fees Can Cost You €127,000. Imagine you invest €200 a month for forty years. Do you know what your fund costs? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #etf",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -1870,18 +1401,6 @@
    }
   },
   {
-   "id": "ig-reel-40",
-   "ep": 40,
-   "channel": "instagram",
-   "dueAt": "2027-02-13T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP40.mp4",
-   "text": "Why Earning More Doesn't Make You Richer (Lifestyle Inflation). Here's something strange. Did your spending grow with your income? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #savingmoney",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-40",
    "ep": 40,
    "channel": "tiktok",
@@ -1914,18 +1433,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "Pay Off Debt or Invest First? Good Debt vs Bad Debt"
-   }
-  },
-  {
-   "id": "ig-reel-41",
-   "ep": 41,
-   "channel": "instagram",
-   "dueAt": "2027-02-15T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP41.mp4",
-   "text": "Pay Off Debt or Invest First? Good Debt vs Bad Debt. Pay off debt or invest first? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #debt",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
@@ -1964,18 +1471,6 @@
    }
   },
   {
-   "id": "ig-reel-42",
-   "ep": 42,
-   "channel": "instagram",
-   "dueAt": "2027-02-17T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP42.mp4",
-   "text": "The 30-Minute Yearly Portfolio Check-Up (8 Steps). You go to the dentist once or twice a year. When did you last review your portfolio? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #stockmarket",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
-   }
-  },
-  {
    "id": "tt-clip-42",
    "ep": 42,
    "channel": "tiktok",
@@ -2008,18 +1503,6 @@
    "youtube": {
     "type": "regularVideo",
     "title": "Buffett Made Most of His Money After 65. Here's the Lesson"
-   }
-  },
-  {
-   "id": "ig-reel-43",
-   "ep": 43,
-   "channel": "instagram",
-   "dueAt": "2027-02-19T18:30:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/main/clips3/ZTI_Clip_EP43.mp4",
-   "text": "Buffett Made Most of His Money After 65. Here's the Lesson. How long have you been investing? Full lesson free on YouTube: Zero to Investor (link in bio). #investing #investingforbeginners #personalfinance #warrenbuffett",
-   "instagram": {
-    "type": "reel",
-    "shouldShareToFeed": true
    }
   },
   {
