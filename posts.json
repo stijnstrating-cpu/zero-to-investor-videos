@@ -24,18 +24,6 @@
  ],
  "posts": [
   {
-   "id": "yt-long-1",
-   "ep": 1,
-   "channel": "youtube",
-   "dueAt": "2026-11-27T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP1_What_Is_a_Stock.mp4",
-   "text": "What is a stock, really? In episode 1 of Zero to Investor, the free beginner course on the stock market, we explain what you actually own when you buy a stock, what market cap is, why stock prices move every day, the #1 beginner mistake, and the two ways people make money from stocks (plus the risks most videos skip). Stick around for the quick quiz at the end!\n\nNo jargon, no hype. Just the basics, explained from zero.\n\nCHAPTERS\n0:00 What are you actually buying?\n0:19 The lemonade stand example\n0:47 How much of a company do you own?\n1:04 What is market cap?\n1:30 Why companies sell shares\n1:54 IPOs and stock exchanges\n2:22 What you get as a shareholder\n2:50 Why stock prices move\n3:15 The #1 beginner mistake\n3:53 2 ways to make money from stocks\n4:13 The risks\n4:38 Stocks vs a savings account\n5:10 Quick quiz\n5:48 Recap + next episode\n\nNext episode: How the stock market actually works, and what happens when you press \"buy\".\n\nZero to Investor is a free investing course for complete beginners (Season 1, episode 1). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "What Is a Stock? What You're ACTUALLY Buying (Beginner Guide)"
-   }
-  },
-  {
    "id": "tt-clip-1",
    "ep": 1,
    "channel": "tiktok",
@@ -56,18 +44,6 @@
    "youtube": {
     "type": "short",
     "title": "What Is a Stock? What You're ACTUALLY Buying (Beginner Guide) #shorts"
-   }
-  },
-  {
-   "id": "yt-long-2",
-   "ep": 2,
-   "channel": "youtube",
-   "dueAt": "2026-11-29T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP2_How_The_Stock_Market_Works.mp4",
-   "text": "What actually happens in the second after you press \"buy\"? In episode 2 of Zero to Investor, the free beginner course on the stock market, we follow one order from your phone to the stock exchange and back.\n\nYou'll learn the difference between the primary and secondary market, why you need a broker, how the order book works (bids, asks and the spread), what market makers do, how settlement works (T+1 and T+2), who actually holds your shares, and what indexes like the S&P 500 and the AEX really measure. Plus: bull vs bear markets, and a quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 What happens when you press buy?\n0:24 The two stock markets (primary vs secondary)\n1:03 Stock exchanges & opening hours\n1:55 Why you need a broker\n2:20 The order book: bids, asks & the spread\n3:00 Your order, step by step\n3:36 Market makers\n4:02 Settlement (T+1 / T+2) & who holds your shares\n4:53 Indexes: S&P 500 & AEX\n5:38 Bull vs bear markets\n6:07 Quick quiz\n6:51 Recap + next episode\n\nNext episode: How to buy your first stock - choosing a broker, real costs, and market vs limit orders.\n\nZero to Investor is a free investing course for complete beginners (Season 1, episode 2). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "How the Stock Market Works: What Happens When You Press BUY"
    }
   },
   {
@@ -94,18 +70,6 @@
    }
   },
   {
-   "id": "yt-long-3",
-   "ep": 3,
-   "channel": "youtube",
-   "dueAt": "2026-12-01T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP3_How_To_Buy_Your_First_Stock.mp4",
-   "text": "Ready to buy your very first stock? In episode 3 of Zero to Investor, we go from theory to practice.\n\nYou'll learn the three checks to do before you invest a single euro, how to choose a broker (and what to compare), what investing REALLY costs (transaction fees, the spread, currency conversion, account fees, and why \"zero commission\" is never truly free), and the difference between a market order, a limit order and a stop loss. Then we walk through your first order step by step, and finish with what to do after you buy (hint: the hardest part is doing nothing).\n\nAs always, there's a quick quiz at the end to test yourself.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Today we actually buy a stock\n0:23 3 checks before you invest\n0:59 How to choose a broker\n1:46 Opening an account\n2:08 What investing really costs\n3:29 Market vs limit vs stop loss orders\n4:37 Your first order, step by step\n5:29 What to do after you buy\n6:01 Quick quiz\n6:43 Recap + next episode\n\nNext episode: ETFs & index funds: how to buy hundreds of companies with a single click.\n\nZero to Investor is a free investing course for complete beginners (Season 1, episode 3). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "How to Buy Your First Stock (Step by Step for Beginners)"
-   }
-  },
-  {
    "id": "tt-clip-3",
    "ep": 3,
    "channel": "tiktok",
@@ -126,18 +90,6 @@
    "youtube": {
     "type": "short",
     "title": "How to Buy Your First Stock (Step by Step for Beginners) #shorts"
-   }
-  },
-  {
-   "id": "yt-long-4",
-   "ep": 4,
-   "channel": "youtube",
-   "dueAt": "2026-12-03T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP4_ETFs_And_Index_Funds.mp4",
-   "text": "What if you could buy hundreds of companies with a single click? In episode 4 of Zero to Investor, we explain ETFs and index funds, the way millions of people invest without ever picking a single stock.\n\nYou'll learn what an ETF actually is, how index funds work, why most actively managed funds fail to beat the market over the long run, and how a \"tiny\" yearly cost can cost you tens of thousands over a lifetime. We also cover the main types of ETFs, accumulating vs distributing, what UCITS means if you invest from Europe, six things to compare when choosing an ETF, the risks nobody mentions, and how to combine ETFs with individual stocks.\n\nStick around for the quick quiz at the end!\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Buy 500 companies with one click\n0:22 Why picking stocks is hard\n0:48 What is an ETF?\n1:18 Index funds & passive investing\n1:44 Active vs passive: who wins?\n2:15 How costs eat your returns\n3:04 Types of ETFs\n3:47 Accumulating vs distributing (+ UCITS)\n4:28 How to compare ETFs\n4:58 The risks of ETFs\n5:35 ETFs vs individual stocks\n6:10 Quick quiz\n6:51 Recap + next episode\n\nNext episode: How companies make money: revenue, costs, profit and margins.\n\nZero to Investor is a free investing course for complete beginners (Season 1, episode 4). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #etf",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "ETFs Explained: Buy 500 Companies in One Click"
    }
   },
   {
@@ -164,18 +116,6 @@
    }
   },
   {
-   "id": "yt-long-5",
-   "ep": 5,
-   "channel": "youtube",
-   "dueAt": "2026-12-05T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP5_How_Companies_Make_Money.mp4",
-   "text": "How does a company actually make money, and how can you tell if it's a good business? In episode 5 of Zero to Investor, we follow the money through a company, from the top line to the bottom line, using a simple lemonade stand you can calculate yourself.\n\nYou'll learn revenue, cost of goods sold, gross profit and gross margin, operating expenses and operating profit, net profit and earnings per share (EPS). Then we go deeper: operating leverage (why some company profits swing so violently), the most common business models, what great businesses look like in their numbers, the red flags to watch out for, and how to think about companies that don't make a profit yet.\n\nTest yourself with the quick quiz at the end!\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 The 5 numbers every investor checks\n0:26 Revenue (the top line)\n0:59 Gross profit & gross margin\n1:46 Operating expenses & operating profit\n2:31 Net profit & earnings per share (EPS)\n3:18 Operating leverage\n4:05 Business models\n4:44 What a great business looks like (+ red flags)\n5:39 Unprofitable companies\n6:20 Quick quiz\n7:04 Recap + next episode\n\nNext episode: The 3 financial statements, made simple: income statement, balance sheet and cash flow statement.\n\nZero to Investor is a free investing course for complete beginners (Season 1, episode 5). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Revenue vs Profit: How Companies Really Make Money"
-   }
-  },
-  {
    "id": "tt-clip-5",
    "ep": 5,
    "channel": "tiktok",
@@ -196,18 +136,6 @@
    "youtube": {
     "type": "short",
     "title": "Revenue vs Profit: How Companies Really Make Money #shorts"
-   }
-  },
-  {
-   "id": "yt-long-6",
-   "ep": 6,
-   "channel": "youtube",
-   "dueAt": "2026-12-07T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP6_The_3_Financial_Statements.mp4",
-   "text": "Financial statements look like scary walls of numbers. After this video, they won't. In episode 6 of Zero to Investor, we break down the three statements every listed company publishes, using our simple lemonade stand.\n\nYou'll learn how to read the income statement (the \"video\"), the balance sheet (the \"photo\": assets = liabilities + equity) and the cash flow statement (the \"bank account\"). We cover how to judge financial health (net debt, paying next year's bills, growing equity), why profit and cash are not the same thing, the three parts of the cash flow statement, free cash flow, return on equity, debt to equity, how the three statements connect, the red flags to watch for, and where to find the reports.\n\nAs always, a quick quiz at the end!\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Why the 3 statements matter\n0:26 Video, photo, bank account\n0:54 The income statement\n1:26 The balance sheet (assets = liabilities + equity)\n2:16 Is the company financially healthy?\n3:00 The cash flow statement: profit vs cash\n3:38 Operating, investing & financing cash flow\n4:09 Free cash flow\n4:51 Return on equity & debt to equity\n5:38 How the statements connect\n6:00 Red flags & where to find the reports\n6:42 Quick quiz\n7:22 Recap + next episode\n\nNext episode: Cheap or expensive? Valuation ratios like P/E, P/S and PEG explained.\n\nZero to Investor is a free investing course for complete beginners (Season 1, episode 6). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Financial Statements Explained: Why Cash Beats Profit"
    }
   },
   {
@@ -234,18 +162,6 @@
    }
   },
   {
-   "id": "yt-long-7",
-   "ep": 7,
-   "channel": "youtube",
-   "dueAt": "2026-12-09T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP7_Cheap_Or_Expensive.mp4",
-   "text": "Is a $10 stock cheap? Is a $1,000 stock expensive? In episode 7 of Zero to Investor, you'll learn how investors actually decide, using valuation ratios.\n\nWe cover the P/E ratio (and earnings yield), trailing vs forward P/E, what to compare it with, why growth changes everything (with a worked example), the PEG ratio, price to sales for companies without profits, enterprise value and EV/EBITDA, and the sneaky difference between official and \"adjusted\" earnings. Then we go through the three traps that catch beginners: value traps, great companies that always look expensive, and cyclical stocks. Finally, a simple checklist you can use on any stock.\n\nQuick quiz at the end, as always!\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Cheap or expensive?\n0:28 The core idea (the rental house)\n0:55 The P/E ratio & earnings yield\n1:38 Trailing vs forward P/E\n1:58 What to compare a P/E with\n2:23 Why growth changes everything\n3:04 The PEG ratio\n3:35 Price to sales (P/S)\n4:07 Enterprise value & EV/EBITDA\n4:41 Official vs adjusted earnings\n5:28 3 valuation traps\n6:06 Your valuation checklist\n6:25 Quick quiz\n7:08 Recap + next episode\n\nNext episode: DCF explained for beginners: how to estimate what a company is really worth.\n\nZero to Investor is a free investing course for complete beginners (Season 1, episode 7). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #valuation",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Why a $1,000 Stock Can Be Cheaper Than a $10 Stock"
-   }
-  },
-  {
    "id": "tt-clip-7",
    "ep": 7,
    "channel": "tiktok",
@@ -266,18 +182,6 @@
    "youtube": {
     "type": "short",
     "title": "Why a $1,000 Stock Can Be Cheaper Than a $10 Stock #shorts"
-   }
-  },
-  {
-   "id": "yt-long-8",
-   "ep": 8,
-   "channel": "youtube",
-   "dueAt": "2026-12-11T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP8_DCF_Explained.mp4",
-   "text": "What is a company actually worth? In episode 8 of Zero to Investor, we build a discounted cash flow model (DCF) together, step by step, with simple numbers you can follow on paper.\n\nYou'll learn the time value of money, what a discount rate is, how to estimate future free cash flows, how to discount them, what the terminal value is (and why it's usually the biggest part), how to go from business value to value per share, where real-life inputs come from, the margin of safety, why DCF models are so sensitive to assumptions (\"garbage in, garbage out\"), and the clever reverse DCF that shows what the market already expects.\n\nTest yourself with the quick quiz at the end!\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 What is a company worth?\n0:28 The core idea\n0:56 The time value of money & discount rate\n1:35 Step 1: estimate free cash flow\n2:14 Step 2: discount to today\n2:41 Step 3: the terminal value\n3:24 Step 4: value per share\n3:54 Where the inputs come from\n4:42 Margin of safety\n5:11 Garbage in, garbage out\n5:53 The reverse DCF\n6:17 Quick quiz\n6:57 Recap + next episode\n\nNext episode: How to research a stock, step by step: from first idea to final decision.\n\nZero to Investor is a free investing course for complete beginners (Season 1, episode 8). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #dcf",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "How to Value a Stock: DCF Explained Simply"
    }
   },
   {
@@ -304,18 +208,6 @@
    }
   },
   {
-   "id": "yt-long-9",
-   "ep": 9,
-   "channel": "youtube",
-   "dueAt": "2026-12-13T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP9_How_To_Research_A_Stock.mp4",
-   "text": "How do you go from \"I heard about this company\" to a confident decision? In episode 9 of Zero to Investor, we bring the whole course together into one simple, repeatable 8-step research process.\n\n1. Find an idea (without falling for hype)\n2. Understand the business (the two-sentence test)\n3. Look for a moat: brand, network effects, switching costs, cost advantages, patents\n4. Check at least five years of financials\n5. Judge the people in charge (track record, insider trades, capital allocation)\n6. Write the bear case: what could go wrong?\n7. Valuation: ratios and DCF scenarios\n8. Write your investment thesis, including what would make you sell\n\nThen we run all eight steps in 60 seconds on a fictional company, and share the best free sources for your research.\n\nQuick quiz at the end!\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 One repeatable research process\n0:29 Step 1: find an idea\n1:04 Step 2: understand the business\n1:30 Step 3: look for a moat\n2:20 Step 4: check the financials\n2:48 Step 5: judge the management\n3:28 Step 6: what could go wrong?\n3:59 Step 7: valuation\n4:26 Step 8: write your thesis\n5:03 Example: all 8 steps in 60 seconds\n6:08 The best free research sources\n6:38 Quick quiz\n7:15 Recap + next episode\n\nNext episode: Risk, diversification & emotions: why your own brain is often the biggest risk to your money.\n\nZero to Investor is a free investing course for complete beginners (Season 1, episode 9). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "How to Research a Stock in 8 Steps (Beginner Checklist)"
-   }
-  },
-  {
    "id": "tt-clip-9",
    "ep": 9,
    "channel": "tiktok",
@@ -336,18 +228,6 @@
    "youtube": {
     "type": "short",
     "title": "How to Research a Stock in 8 Steps (Beginner Checklist) #shorts"
-   }
-  },
-  {
-   "id": "yt-long-10",
-   "ep": 10,
-   "channel": "youtube",
-   "dueAt": "2026-12-15T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP10_Risk_Diversification_Emotions.mp4",
-   "text": "The biggest risk to your money often isn't the market. It's you. Morningstar's latest \"Mind the Gap\" study found that over the 10 years to the end of 2025, US funds returned about 9.9% per year, while the average investor in them earned only about 8.7%, because of badly timed buying and selling.\n\nIn episode 10 of Zero to Investor, you'll learn what risk really is (company risk vs market risk), the math of losses every investor should know, how diversification works (and what it can't protect you from), how time helps, what real crashes like 2008 and 2020 looked like, the fear and greed cycle, the five cognitive biases that cost investors the most, and simple rules to beat your own brain, including rebalancing.\n\nQuick quiz at the end!\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 The biggest risk is you\n0:43 What is risk? Company vs market risk\n1:19 The math of losses\n1:45 Diversification\n2:26 How to diversify (and the overlap trap)\n3:03 Time & your horizon\n3:34 Real crashes: 2008 and 2020\n4:15 Fear, greed & the cycle\n4:44 5 cognitive biases\n5:35 Rules to beat your brain (+ rebalancing)\n6:33 Quick quiz\n7:15 Recap + next episode\n\nNext episode: The biggest beginner mistakes: 10 traps that cost new investors money, and how to avoid them.\n\nZero to Investor is a free investing course for complete beginners (Season 1, episode 10). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Why Most Investors Underperform Their Own Funds"
    }
   },
   {
@@ -374,18 +254,6 @@
    }
   },
   {
-   "id": "yt-long-11",
-   "ep": 11,
-   "channel": "youtube",
-   "dueAt": "2026-12-17T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP11_Biggest_Beginner_Mistakes.mp4",
-   "text": "Almost every investor makes the same mistakes when they start. The expensive part is making them with real money, again and again. In episode 11 of Zero to Investor, we count down the 10 biggest beginner mistakes, why they happen, and exactly how to avoid each one.\n\nFrom investing money you need soon, chasing hype and trying to time the market, to overtrading, ignoring costs, using leverage you don't understand (like CFDs), and panic selling, all the way to the #1 mistake of all. Plus two bonus mistakes: comparing yourself to others online, and getting stuck on your purchase price.\n\nTest yourself with the quick quiz at the end!\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 10 mistakes every beginner makes\n0:28 #10 Investing money you need soon\n0:54 #9 Buying without knowing why\n1:16 #8 Chasing hype & hot tips\n1:45 #7 Trying to time the market\n2:19 #6 Everything in one or two stocks\n2:51 #5 Trading too much\n3:18 #4 Ignoring costs\n3:49 #3 Leverage you don't understand\n4:25 #2 Panic selling\n4:54 #1 Never starting\n5:24 Bonus: comparing yourself to others\n5:47 Bonus: stuck on your purchase price\n6:20 Quick quiz\n6:56 Recap + next episode\n\nNext episode: Building your first portfolio: the season one finale.\n\nZero to Investor is a free investing course for complete beginners (Season 1, episode 11). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "10 Beginner Investing Mistakes That Cost You Money"
-   }
-  },
-  {
    "id": "tt-clip-11",
    "ep": 11,
    "channel": "tiktok",
@@ -406,18 +274,6 @@
    "youtube": {
     "type": "short",
     "title": "10 Beginner Investing Mistakes That Cost You Money #shorts"
-   }
-  },
-  {
-   "id": "yt-long-12",
-   "ep": 12,
-   "channel": "youtube",
-   "dueAt": "2026-12-19T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP12_Building_Your_First_Portfolio.mp4",
-   "text": "The season one finale of Zero to Investor! You know what stocks and ETFs are, how to read and value a company, and which mistakes to avoid. Now we put it all together into an actual portfolio.\n\nThis isn't a \"buy this\" video. Instead, you'll get a 7-step framework you can use to build a portfolio that fits your life: the foundation (emergency fund and expensive debt), goals and time horizon, risk tolerance, asset allocation (stocks, bonds and cash), building a core of broad ETFs, optional satellites with simple position-size rules, lump sum vs monthly investing (dollar cost averaging), automating, rebalancing and maintaining. We finish with three fictional investors, three different portfolios, one framework.\n\nFinal quiz of season one at the end!\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 The season one finale\n0:29 Step 1: the foundation\n1:02 Step 2: goals, horizon & risk tolerance\n1:34 Step 3: asset allocation\n2:25 Step 4: build your core\n3:06 Step 5: satellites (optional)\n3:36 Step 6: lump sum vs monthly investing\n4:21 Step 7: maintain & rebalance\n4:56 Three example investors\n5:48 Season one complete + what's next\n6:19 Final quiz\n7:00 Recap + next episode\n\nNext episode: Bonus episode: compound interest, and why time is the most powerful tool an investor has.\n\nZero to Investor is a free investing course for complete beginners (Season 1, episode 12). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "How to Build Your First Investment Portfolio (Step by Step)"
    }
   },
   {
@@ -444,18 +300,6 @@
    }
   },
   {
-   "id": "yt-long-13",
-   "ep": 13,
-   "channel": "youtube",
-   "dueAt": "2026-12-21T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP13_Compound_Interest.mp4",
-   "text": "Two friends invest €200 a month. One invests for 10 years and stops; the other starts 10 years later and invests for 30 years, putting in three times as much. Who ends up with more? In episode 13 of Zero to Investor, the first bonus episode, we explain the most powerful force in investing: compound interest.\n\nYou'll see the difference between simple and compound interest, why the biggest growth comes at the end (the snowball effect), the rule of 72 for estimating how fast money doubles, the Anna vs Ben example, what €200 a month for 40 years could become, the four enemies of compounding (costs, interruptions, big losses and inflation), how compounding works against you with expensive debt, which return to use when planning, and five simple habits to put compounding to work.\n\nAll examples are simplified and assume a smooth 7% per year; real returns vary and are never guaranteed. Quick quiz at the end!\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Who ends up with more?\n0:30 Simple vs compound interest\n1:15 The snowball effect\n1:52 The rule of 72\n2:23 Anna vs Ben\n3:08 €200 a month for 40 years\n3:41 The 4 enemies of compounding\n4:23 The dark side: debt\n4:54 Which return to plan with\n5:30 5 habits to harness compounding\n5:58 Time in the market\n6:30 Quick quiz\n7:10 Recap + next episode\n\nNext episode: Dividends explained: getting paid just for owning a company.\n\nZero to Investor is a free investing course for complete beginners (Bonus, episode 13). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #compoundinterest",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Compound Interest: She Invested 3x Less and Ended With More"
-   }
-  },
-  {
    "id": "tt-clip-13",
    "ep": 13,
    "channel": "tiktok",
@@ -476,18 +320,6 @@
    "youtube": {
     "type": "short",
     "title": "Compound Interest: She Invested 3x Less and Ended With More #shorts"
-   }
-  },
-  {
-   "id": "yt-long-14",
-   "ep": 14,
-   "channel": "youtube",
-   "dueAt": "2026-12-23T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP14_Dividends_Explained.mp4",
-   "text": "Getting paid just for owning a company sounds amazing, and it is. But dividends are also widely misunderstood. In episode 14 of Zero to Investor, you'll learn how dividends really work.\n\nWe cover what a dividend is and why some companies pay them while others don't, the dividend yield (and the dividend trap), the payout ratio and free cash flow, the four key dates (including the ex-dividend date), why a dividend is not free money, the power of dividend growth and dividend aristocrats, reinvesting dividends (DRIP and accumulating ETFs), dividend taxes like the Dutch dividend tax and US withholding with a W-8BEN form, dividend ETFs, and the red flags that a dividend is in danger.\n\nTax rules differ per person and change over time; check your own situation. Quick quiz at the end!\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Getting paid to own a company\n0:27 What is a dividend?\n0:57 Why some companies pay and others don't\n1:29 Dividend yield & the dividend trap\n2:02 Payout ratio\n2:36 The 4 dividend dates\n3:05 A dividend is not free money\n3:50 Dividend growth & aristocrats\n4:27 Reinvesting dividends\n5:00 Dividend taxes\n5:35 Dividend ETFs & buybacks\n6:14 Red flags: is the dividend safe?\n6:36 Quick quiz\n7:16 Recap + next episode\n\nNext episode: Inflation & interest rates: how central banks can move the entire stock market.\n\nZero to Investor is a free investing course for complete beginners (Bonus, episode 14). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #dividends",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Dividends Explained: Why a Dividend Is NOT Free Money"
    }
   },
   {
@@ -514,18 +346,6 @@
    }
   },
   {
-   "id": "yt-long-15",
-   "ep": 15,
-   "channel": "youtube",
-   "dueAt": "2026-12-25T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP15_Inflation_And_Interest_Rates.mp4",
-   "text": "One central bank announcement, and the whole stock market moves. Why? In episode 15 of Zero to Investor, we explain the link between inflation, interest rates and stock prices.\n\nYou'll learn what inflation is and how it's measured, why central banks like the ECB and the Federal Reserve target about 2%, how interest rates act as the brake and gas pedal of the economy, what happened in 2022 (euro area inflation peaked around 10.6% and the S&P 500 fell roughly 19%), the four reasons higher rates hurt stocks, how rates connect to the DCF model and why growth stocks get hit hardest, pricing power and inflation, why bond prices move opposite to rates, real returns, and what (not) to do with all this knowledge.\n\nQuick quiz at the end!\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Why central banks move markets\n0:29 What is inflation?\n1:03 The 2% target\n1:31 How interest rates work\n1:59 The 2022 example\n2:38 4 ways higher rates hurt stocks\n3:08 Rates and the DCF\n3:44 Why growth stocks get hit hardest\n4:21 Pricing power vs inflation\n4:56 Bonds and interest rates\n5:23 Real returns\n6:09 What should you do?\n6:45 Quick quiz\n7:26 Recap + next episode\n\nNext episode: Buybacks, stock splits & dilution: what changes in the number of shares really mean for you.\n\nZero to Investor is a free investing course for complete beginners (Bonus, episode 15). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #inflation",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "How Interest Rates & Inflation Move the Stock Market"
-   }
-  },
-  {
    "id": "tt-clip-15",
    "ep": 15,
    "channel": "tiktok",
@@ -546,18 +366,6 @@
    "youtube": {
     "type": "short",
     "title": "How Interest Rates & Inflation Move the Stock Market #shorts"
-   }
-  },
-  {
-   "id": "yt-long-16",
-   "ep": 16,
-   "channel": "youtube",
-   "dueAt": "2026-12-27T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP16_Buybacks_Splits_Dilution.mp4",
-   "text": "A stock price drops by two thirds overnight and nobody loses a cent. A company's profit stays flat, but its earnings per share rise. A company grows fast, but its shareholders barely benefit. In episode 16 of Zero to Investor, we solve all three puzzles by looking at the number of shares.\n\nUsing a simple pizza analogy, you'll learn how stock splits and reverse splits work (and why reverse splits are often a warning sign), how share buybacks boost earnings per share, buybacks vs dividends (including taxes and the US buyback tax), good vs bad buybacks, what dilution is and why companies issue new shares, why stock-based compensation is a real cost, and how to check a company's share count yourself.\n\nQuick quiz at the end!\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Three puzzles\n0:33 A company is a pizza\n0:59 Stock splits\n1:31 Why companies split\n2:00 Reverse splits\n2:26 Share buybacks\n2:51 How buybacks boost EPS\n3:20 Buybacks vs dividends\n3:55 Good vs bad buybacks\n4:27 Dilution\n4:53 Why companies issue new shares\n5:19 Stock-based compensation\n5:52 How to check the share count\n6:28 Quick quiz\n7:12 Recap + next episode\n\nNext episode: Growth vs value investing: two famous styles, and which one fits you.\n\nZero to Investor is a free investing course for complete beginners (Bonus, episode 16). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Why a Stock Split Changes Nothing (But Dilution Does)"
    }
   },
   {
@@ -584,18 +392,6 @@
    }
   },
   {
-   "id": "yt-long-17",
-   "ep": 17,
-   "channel": "youtube",
-   "dueAt": "2026-12-29T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP17_Growth_vs_Value.mp4",
-   "text": "Some investors hunt for tomorrow's giants. Others hunt for overlooked bargains. In episode 17 of Zero to Investor, we explain the two great schools of investing: growth and value.\n\nYou'll learn how growth investing and value investing work, the legends behind them (Benjamin Graham and Mr. Market, Warren Buffett and Charlie Munger, Philip Fisher, Peter Lynch), which numbers each style focuses on, a side-by-side example of two fictional companies, the biggest risks of each style (overpaying vs value traps), why the styles take turns leading the market, middle paths like GARP and quality investing, growth and value ETFs, and three questions to decide which style fits you.\n\nQuick quiz at the end!\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Two ways to find great investments\n0:30 Growth investing\n1:10 Value investing\n1:44 The legends: Graham, Buffett, Fisher, Lynch\n2:38 What each style looks at\n3:09 Example: Rocket Corp vs Steady Corp\n3:47 The risk of growth: overpaying\n4:20 The risk of value: value traps\n4:47 Which style wins?\n5:19 GARP & quality investing\n5:56 Growth & value ETFs\n6:21 Which style fits you?\n7:03 Quick quiz\n7:38 Recap + next episode\n\nNext episode: How to spot stock scams & hype: the red flags that protect your money.\n\nZero to Investor is a free investing course for complete beginners (Bonus, episode 17). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Growth vs Value Investing: Which Style Fits You?"
-   }
-  },
-  {
    "id": "tt-clip-17",
    "ep": 17,
    "channel": "tiktok",
@@ -616,18 +412,6 @@
    "youtube": {
     "type": "short",
     "title": "Growth vs Value Investing: Which Style Fits You? #shorts"
-   }
-  },
-  {
-   "id": "yt-long-18",
-   "ep": 18,
-   "channel": "youtube",
-   "dueAt": "2026-12-31T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP18_How_To_Spot_Stock_Scams.mp4",
-   "text": "Every year, people lose enormous amounts of money to investment scams, not because they're stupid, but because scams are designed by professionals to exploit how our brains work. In episode 18 of Zero to Investor, you'll learn how to protect yourself.\n\nWe cover how scams use greed, fear and trust, the biggest red flags (guaranteed high returns, pressure and urgency, unlicensed companies and clone firms, unsolicited contact), how a pump and dump works, fake celebrity ads and AI deepfakes, fake trading platforms, relationship scams, suspicious payment methods, recovery scams, hype and paid influencers, what to do if you've been scammed, and a quick checklist to use before investing anywhere. Plus how to check a firm with the AFM register (Netherlands) or the SEC and FINRA BrokerCheck (US).\n\nQuick quiz at the end!\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Scams are designed by professionals\n0:31 How scams work: greed, fear & trust\n1:03 Red flag 1: guaranteed high returns\n1:26 Red flag 2: pressure & urgency\n1:50 Red flag 3: unlicensed companies\n2:35 Red flag 4: unsolicited contact\n3:11 The pump and dump\n3:51 Fake ads, fake platforms & relationship scams\n4:28 Suspicious payment methods\n4:55 The recovery scam\n5:17 Hype & influencers\n5:50 What to do if you are scammed\n6:17 Your anti-scam checklist\n6:42 Quick quiz\n7:20 Recap + next episode\n\nNext episode: How to read an earnings report, and why stocks sometimes fall on good news.\n\nZero to Investor is a free investing course for complete beginners (Bonus, episode 18). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "7 Red Flags of Investment Scams Every Beginner Must Know"
    }
   },
   {
@@ -654,18 +438,6 @@
    }
   },
   {
-   "id": "yt-long-19",
-   "ep": 19,
-   "channel": "youtube",
-   "dueAt": "2027-01-02T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP19_How_To_Read_An_Earnings_Report.mp4",
-   "text": "Record revenue, record profit, and the stock falls 10%. Why? In episode 19 of Zero to Investor, the final bonus episode, you'll learn how to read an earnings report like an analyst, and why the market reacts the way it does.\n\nWe cover what earnings season is and when results are released, the earnings package (press release, presentation, statements and the earnings call), why expectations and the analyst consensus matter more than \"good\" or \"bad\" results, beats vs misses, which headline numbers to check first, why guidance is often the most important part, how to dig into segments and key metrics, the quality of a beat, what to listen for on the earnings call, the five reasons stocks fall on good news, a fictional worked example, and how long-term investors should use earnings reports.\n\nThis completes season one and the bonus episodes. Season two starts next with bonds. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Why stocks fall on record results\n0:32 Earnings season explained\n1:19 The earnings package\n1:49 Expectations, consensus, beats & misses\n2:31 The headline numbers\n3:03 Why guidance matters most\n3:31 Digging into the details\n4:13 The earnings call\n4:40 5 reasons stocks fall on good news\n5:21 Example: Lemon Corp earnings\n5:57 How long-term investors should use reports\n6:35 Quick quiz\n7:16 Recap & course finale\n\nNext episode: Season 2 starts: bonds explained, the other half of investing.\n\nZero to Investor is a free investing course for complete beginners (Bonus, episode 19). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Why Stocks Fall After Great Earnings (How to Read Earnings)"
-   }
-  },
-  {
    "id": "tt-clip-19",
    "ep": 19,
    "channel": "tiktok",
@@ -686,18 +458,6 @@
    "youtube": {
     "type": "short",
     "title": "Why Stocks Fall After Great Earnings (How to Read Earnings) #shorts"
-   }
-  },
-  {
-   "id": "yt-long-20",
-   "ep": 20,
-   "channel": "youtube",
-   "dueAt": "2027-01-04T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP20_Bonds_Explained.mp4",
-   "text": "Most beginners only think about stocks, but the bond market moves your mortgage rate, your savings rate and the stock market itself. In episode 20 of Zero to Investor, the start of season two, you'll learn exactly how bonds work.\n\nWe cover what a bond is (coupon, face value and maturity), how bonds differ from stocks, government vs corporate bonds, credit ratings and junk bonds, coupon vs yield, the golden rule that bond prices fall when interest rates rise, duration and what happened in 2022, the four main risks, the yield curve and what an inversion means, how to invest with individual bonds or bond ETFs, and why many investors hold bonds next to stocks. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 The market most beginners ignore\n0:28 What is a bond?\n1:08 Bonds vs stocks\n1:42 Government vs corporate bonds & ratings\n2:25 Coupon vs yield\n2:58 Why bond prices fall when rates rise\n3:38 Duration & the 2022 bond crash\n4:16 The 4 main risks\n4:47 The yield curve\n5:17 How to invest: bonds vs bond ETFs\n5:58 Why own bonds?\n6:41 Quick quiz\n7:20 Recap + next episode\n\nNext episode: Stock market crashes, and what history teaches us about them.\n\nZero to Investor is a free investing course for complete beginners (Season 2, episode 20). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #bonds",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Bonds Explained: Why Bond Prices Fall When Rates Rise"
    }
   },
   {
@@ -724,18 +484,6 @@
    }
   },
   {
-   "id": "yt-long-21",
-   "ep": 21,
-   "channel": "youtube",
-   "dueAt": "2027-01-06T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP21_Stock_Market_Crashes.mp4",
-   "text": "Crashes feel like the end of the world, but history tells a different story. In episode 21 of Zero to Investor, we look at the biggest stock market crashes and what they teach every investor.\n\nWe cover the difference between a correction, a bear market and a crash, the 1929 crash and the Great Depression, Black Monday 1987, the dot-com bubble, the 2008 financial crisis, the 2020 Covid crash, the 2022 bear market, Japan's 34-year wait after 1989, how long each recovery took, five lessons from history, and how to prepare for the next crash before it happens. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 The day the market fell 22.6%\n0:27 Correction vs bear market vs crash\n0:46 1929 & the Great Depression\n1:31 Black Monday 1987\n1:53 The dot-com bubble\n2:26 The 2008 financial crisis\n2:57 The 2020 Covid crash\n3:21 The 2022 bear market\n3:46 Japan's 34-year wait\n4:15 Crashes side by side\n4:32 5 lessons from history\n5:23 How to prepare for the next crash\n5:54 Quick quiz\n6:35 Recap + next episode\n\nNext episode: The economic data that moves markets: inflation, the jobs report and GDP.\n\nZero to Investor is a free investing course for complete beginners (Season 2, episode 21). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarketcrash",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Every Major Stock Market Crash (And How Long Recovery Took)"
-   }
-  },
-  {
    "id": "tt-clip-21",
    "ep": 21,
    "channel": "tiktok",
@@ -756,18 +504,6 @@
    "youtube": {
     "type": "short",
     "title": "Every Major Stock Market Crash (And How Long Recovery Took) #shorts"
-   }
-  },
-  {
-   "id": "yt-long-22",
-   "ep": 22,
-   "channel": "youtube",
-   "dueAt": "2027-01-08T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP22_Economic_Data_That_Moves_Markets.mp4",
-   "text": "Every month, a handful of numbers make stocks, bonds and currencies jump in seconds. In episode 22 of Zero to Investor, you'll learn what they are and why they matter.\n\nWe cover the economic calendar, inflation (CPI, core inflation, PCE and eurozone inflation), the US jobs report (payrolls, unemployment and wage growth), GDP and why US and European growth numbers aren't comparable at first sight, PMIs and the magic number 50, consumer spending, weekly jobless claims, producer prices and housing data, why markets react to surprises versus the consensus, why good news can be bad news, central bank meetings, and how long-term investors should use economic data. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 The number millions of traders wait for\n0:31 The economic calendar\n0:58 Inflation: CPI, core & PCE\n1:53 The jobs report\n2:17 GDP & recessions\n3:02 PMIs: the magic number 50\n3:29 Consumer spending\n3:52 Jobless claims, producer prices & housing\n4:28 Surprises & why good news can be bad news\n5:17 Central bank meetings\n5:48 How long-term investors should use data\n6:24 Quick quiz\n7:02 Recap + next episode\n\nNext episode: Sectors and the economic cycle: why some stocks shine in a boom while others hold up in a downturn.\n\nZero to Investor is a free investing course for complete beginners (Season 2, episode 22). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Good News Is Bad News? How CPI & Jobs Data Move Stocks"
    }
   },
   {
@@ -794,18 +530,6 @@
    }
   },
   {
-   "id": "yt-long-23",
-   "ep": 23,
-   "channel": "youtube",
-   "dueAt": "2027-01-10T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP23_Sectors_And_The_Economic_Cycle.mp4",
-   "text": "When the economy booms, car makers and airlines fly. When a recession hits, they fall hardest, while the toothpaste company barely notices. In episode 23 of Zero to Investor, you'll learn how sectors work and how they move through the economic cycle.\n\nWe cover the 11 stock market sectors, the four phases of the economic cycle, cyclical vs defensive sectors, a worked example of a cyclical and a defensive company in a boom and a recession, how interest rates hit sectors differently, sectors with their own drivers like energy and materials, why sector rotation is so hard in practice, and four practical ways to use sectors as an investor. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Why some stocks fly and others barely move\n0:28 The 11 sectors\n1:07 The economic cycle\n1:47 Cyclical sectors\n2:28 Defensive sectors\n3:00 Example: Holiday Corp vs Fresh Corp\n3:37 How interest rates affect sectors\n4:17 Energy, materials & tech\n4:45 Sector rotation: theory vs practice\n5:21 How to use sectors as an investor\n6:15 Quick quiz\n6:55 Recap + next episode\n\nNext episode: Economic moats: the competitive advantages that keep great companies great.\n\nZero to Investor is a free investing course for complete beginners (Season 2, episode 23). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Cyclical vs Defensive Stocks: Who Wins in a Recession?"
-   }
-  },
-  {
    "id": "tt-clip-23",
    "ep": 23,
    "channel": "tiktok",
@@ -826,18 +550,6 @@
    "youtube": {
     "type": "short",
     "title": "Cyclical vs Defensive Stocks: Who Wins in a Recession? #shorts"
-   }
-  },
-  {
-   "id": "yt-long-24",
-   "ep": 24,
-   "channel": "youtube",
-   "dueAt": "2027-01-12T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP24_Economic_Moats.mp4",
-   "text": "High profits attract competition, yet some companies keep earning them for decades. Their secret is an economic moat. In episode 24 of Zero to Investor, you'll learn what moats are and how to spot them.\n\nWe cover what an economic moat is, the five types (network effects, switching costs, intangible assets like brands and patents, cost advantages and efficient scale), how to check for a moat in the numbers, why moats and reinvestment create compounding inside a company, a moat check on two fictional companies, how moats erode (Kodak and Nokia), and why even a great company is only a good investment at a sensible price. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Why high profits usually disappear\n0:27 What is an economic moat?\n1:03 Moat 1: network effects\n1:32 Moat 2: switching costs\n2:03 Moat 3: brands, patents & licenses\n2:37 Moat 4: cost advantage\n3:08 Moat 5: efficient scale\n3:28 How to spot a moat in the numbers\n4:00 Why moats matter: compounding\n4:31 Moat check: Bean Corp vs Ledger Corp\n5:10 How moats erode\n5:40 A great company isn't always a great investment\n6:05 Quick quiz\n6:46 Recap + next episode\n\nNext episode: How to read an annual report, the most important document a company publishes.\n\nZero to Investor is a free investing course for complete beginners (Season 2, episode 24). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Economic Moats: Buffett's Favourite Investing Idea, Explained"
    }
   },
   {
@@ -864,18 +576,6 @@
    }
   },
   {
-   "id": "yt-long-25",
-   "ep": 25,
-   "channel": "youtube",
-   "dueAt": "2027-01-14T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP25_How_To_Read_An_Annual_Report.mp4",
-   "text": "Every listed company publishes a free document that tells you almost everything about its business, and most investors never read it. In episode 25 of Zero to Investor, you'll learn how to read an annual report without reading every word.\n\nWe cover what an annual report and the US 10-K are and where to find them (investor relations and SEC EDGAR), the building blocks of every report, how to read the letter to shareholders critically, what to look for in the business section and risk factors, the MD&A, spotting trends in the financial statements, why the notes matter, what the auditor's report tells you, a fictional worked example, and a simple five-step reading plan. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 The document most investors never read\n0:30 What is an annual report (10-K)?\n1:09 The building blocks\n1:37 The letter to shareholders\n2:06 The business section\n2:35 Risk factors: the best trick\n3:00 MD&A\n3:23 The financial statements\n3:47 The notes\n4:15 The auditor's report\n4:44 Example: Lemon Corp\n5:21 A simple reading plan\n5:57 Quick quiz\n6:33 Recap + next episode\n\nNext episode: S&P 500 vs world ETFs, and why investing only in your home market can be risky.\n\nZero to Investor is a free investing course for complete beginners (Season 2, episode 25). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "How to Read an Annual Report (10-K) Without Getting Lost"
-   }
-  },
-  {
    "id": "tt-clip-25",
    "ep": 25,
    "channel": "tiktok",
@@ -896,18 +596,6 @@
    "youtube": {
     "type": "short",
     "title": "How to Read an Annual Report (10-K) Without Getting Lost #shorts"
-   }
-  },
-  {
-   "id": "yt-long-26",
-   "ep": 26,
-   "channel": "youtube",
-   "dueAt": "2027-01-16T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP26_SP500_vs_World_ETFs.mp4",
-   "text": "Many beginners put everything into the S&P 500. But is betting on one country the smartest choice, especially if you don't live there? In episode 26 of Zero to Investor, we compare the S&P 500 with world ETFs.\n\nWe cover the S&P 500, the MSCI World and all-world indexes, why a world ETF is already around 70% American, the case for the S&P 500, the case for the world (Japan and the lost decade of 2000-2009), concentration in the top 10 companies, home bias, currency risk and hedged ETFs, emerging markets, and how to think about choosing between them. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Is one country enough?\n0:30 S&P 500, MSCI World & all-world\n1:05 A world ETF is mostly American\n1:48 The case for the S&P 500\n2:16 The case for the world\n3:03 Concentration in the top 10\n3:35 Home bias\n4:08 Currency risk & hedging\n4:47 Emerging markets\n5:22 How to choose\n6:04 Quick quiz\n6:41 Recap + next episode\n\nNext episode: REITs: the easy way to invest in real estate through the stock market.\n\nZero to Investor is a free investing course for complete beginners (Season 2, episode 26). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #sp500",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "S&P 500 or World ETF? Which Should Beginners Buy?"
    }
   },
   {
@@ -934,18 +622,6 @@
    }
   },
   {
-   "id": "yt-long-27",
-   "ep": 27,
-   "channel": "youtube",
-   "dueAt": "2027-01-18T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP27_REITs_Explained.mp4",
-   "text": "Owning real estate without the tenants, the repairs or the hundreds of thousands of euros? That's what a REIT lets you do. In episode 27 of Zero to Investor, you'll learn how REITs work.\n\nWe cover what a REIT is and why it pays high dividends, the different types (residential, retail, office, industrial, data centres, cell towers and mortgage REITs), why investors like them, FFO and price-to-FFO, what to check before buying, net asset value and discounts, a fictional worked example, the main risks (interest rates, working from home, online shopping and recessions), REITs vs owning a rental property, and how to invest with REIT ETFs. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Real estate without the tenants\n0:28 What is a REIT?\n1:06 Types of REITs\n1:41 Why investors like REITs\n2:11 FFO: the REIT number\n2:46 What to check before buying\n3:16 NAV, discounts & premiums\n3:47 Example: Shelf REIT\n4:23 The risks of REITs\n5:08 REITs vs a rental property\n5:38 How to invest in REITs\n6:12 Quick quiz\n6:53 Recap + next episode\n\nNext episode: Gold, commodities and crypto: do they belong in a portfolio?\n\nZero to Investor is a free investing course for complete beginners (Season 2, episode 27). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #reits",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "REITs Explained: Own Real Estate Through the Stock Market"
-   }
-  },
-  {
    "id": "tt-clip-27",
    "ep": 27,
    "channel": "tiktok",
@@ -966,18 +642,6 @@
    "youtube": {
     "type": "short",
     "title": "REITs Explained: Own Real Estate Through the Stock Market #shorts"
-   }
-  },
-  {
-   "id": "yt-long-28",
-   "ep": 28,
-   "channel": "youtube",
-   "dueAt": "2027-01-20T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP28_Gold_Commodities_And_Crypto.mp4",
-   "text": "Gold has been treasured for thousands of years, oil runs the economy, and Bitcoin is one of the most talked-about assets on the planet. In episode 28 of Zero to Investor, we look at what these assets really are and how they differ from stocks.\n\nWe cover productive vs non-productive assets, gold as a safe haven (and its decades without gains), how to invest in gold (physical, ETCs and miners), commodities and inflation, the hidden roll costs of futures-based funds, what Bitcoin and crypto are, crypto crashes, failed exchanges and scams, three common myths, and how many investors think about these assets in a portfolio. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Gold, oil & Bitcoin\n0:29 Productive vs non-productive assets\n1:05 Gold: safe haven?\n1:45 How to invest in gold\n2:19 Commodities & inflation\n3:00 The hidden cost of commodity funds\n3:34 What is crypto?\n4:04 Crypto risks\n4:50 3 common myths\n5:29 Do they belong in a portfolio?\n6:09 Quick quiz\n6:52 Recap + next episode\n\nNext episode: Options explained simply: calls, puts, and why beginners should be very careful.\n\nZero to Investor is a free investing course for complete beginners (Season 2, episode 28). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #gold",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Gold vs Bitcoin vs Stocks: The One Difference That Matters"
    }
   },
   {
@@ -1004,18 +668,6 @@
    }
   },
   {
-   "id": "yt-long-29",
-   "ep": 29,
-   "channel": "youtube",
-   "dueAt": "2027-01-22T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP29_Options_Explained_Simply.mp4",
-   "text": "You've seen the screenshots of people turning a few hundred euros into thousands with options. You see far fewer of the people who lost everything. In episode 29 of Zero to Investor, you'll learn what options really are.\n\nWe cover what an option is (premium, strike price and expiration), call options with a worked example and payoff table, put options as insurance, leverage, the three things you must get right when buying an option, time decay and volatility, the risks for option sellers, how careful investors use covered calls and protective puts, and four rules if you ever want to explore options. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 The screenshots you see (and the ones you don't)\n0:28 What is an option?\n1:02 Call options\n1:39 The payoff at expiration\n2:12 Put options\n2:37 Leverage: both ways\n3:02 3 things you must get right\n3:28 Time decay & volatility\n3:56 The risk for option sellers\n4:28 Covered calls & protective puts\n4:59 4 rules for options\n5:34 Quick quiz\n6:12 Recap + next episode\n\nNext episode: Short selling and meme stocks, including the wild story of GameStop.\n\nZero to Investor is a free investing course for complete beginners (Season 2, episode 29). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #options",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Options Explained Simply: Why Beginners Lose Money"
-   }
-  },
-  {
    "id": "tt-clip-29",
    "ep": 29,
    "channel": "tiktok",
@@ -1036,18 +688,6 @@
    "youtube": {
     "type": "short",
     "title": "Options Explained Simply: Why Beginners Lose Money #shorts"
-   }
-  },
-  {
-   "id": "yt-long-30",
-   "ep": 30,
-   "channel": "youtube",
-   "dueAt": "2027-01-24T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP30_Short_Selling_And_Meme_Stocks.mp4",
-   "text": "In January 2021, GameStop's stock exploded from around $20 to a peak above $480 in a few weeks, not because the business improved, but because of a battle between hedge funds and millions of small investors. In episode 30 of Zero to Investor, you'll learn how short selling works and what really happened.\n\nWe cover how short selling works, why its risk is unlimited, why investors short at all (hedging, Enron and Wirecard), The Big Short, how a short squeeze works, the GameStop story and WallStreetBets, what happened after the peak, meme stocks, and five lessons for long-term investors. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 GameStop: $20 to $480\n0:32 How short selling works\n1:02 Unlimited risk\n1:36 Why short at all?\n2:13 The Big Short\n2:45 The short squeeze\n3:11 The GameStop story\n3:54 What happened after the peak\n4:17 Meme stocks\n4:54 5 lessons\n5:38 Quick quiz\n6:15 Recap + season finale preview\n\nNext episode: The season finale: how to start investing with little money, even €50 a month.\n\nZero to Investor is a free investing course for complete beginners (Season 2, episode 30). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #gamestop",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Why GameStop Went From $20 to $480: Short Squeezes Explained"
    }
   },
   {
@@ -1074,18 +714,6 @@
    }
   },
   {
-   "id": "yt-long-31",
-   "ep": 31,
-   "channel": "youtube",
-   "dueAt": "2027-01-26T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP31_Investing_With_Little_Money.mp4",
-   "text": "\"I'll start when I have more money\" might be the most expensive sentence in investing. In episode 31 of Zero to Investor, the season two finale, you'll learn how to start investing with little money.\n\nWe cover what €50 a month can grow into, the foundation to build first (emergency fund, expensive debt and time horizon), how to find money to invest and pay yourself first, why costs matter so much with small amounts, ETF savings plans and fractional shares, how to choose a broker, automating your investing, increasing your amount over time, a fictional example investor, what to avoid, and a look back at two seasons. Final quiz of the season at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 What €50 a month can become\n0:33 Build your foundation first\n1:08 Where to find the money\n1:34 Why costs matter so much\n2:10 ETF savings plans & fractional shares\n2:43 Choosing a broker\n3:19 Automate your investing\n3:50 Increase your amount over time\n4:14 Example: Sam\n4:55 What to avoid\n5:30 Two seasons in review\n5:56 Final quiz\n6:34 Recap & season finale\n\nNext episode: Season 3, coming soon. Meanwhile: our daily market recap shorts.\n\nZero to Investor is a free investing course for complete beginners (Season 2, episode 31). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #personalfinance",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "How to Start Investing With Little Money (Even €50 a Month)"
-   }
-  },
-  {
    "id": "tt-clip-31",
    "ep": 31,
    "channel": "tiktok",
@@ -1106,18 +734,6 @@
    "youtube": {
     "type": "short",
     "title": "How to Start Investing With Little Money (Even €50 a Month) #shorts"
-   }
-  },
-  {
-   "id": "yt-long-32",
-   "ep": 32,
-   "channel": "youtube",
-   "dueAt": "2027-01-28T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP32_Why_You_Need_An_Investing_Strategy.mp4",
-   "text": "Most people don't lose money because they pick bad stocks. They lose money because they have no plan. In episode 32 of Zero to Investor, the start of season three about the investor mindset, you'll learn why a strategy matters so much.\n\nWe cover what happens without a strategy, the five questions every investing strategy answers, Sam and Alex (two fictional investors we follow all season), the story of Odysseus and why deciding in advance works, the extra benefits of a plan, common strategies (passive index, core and satellite, dividend and life-cycle investing), why simple strategies win in real life, and how to stress test your strategy. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Why most people really lose money\n0:30 What happens without a strategy\n1:05 A strategy = 5 answers\n1:30 Meet Sam and Alex\n2:13 Odysseus and the mast\n2:42 More benefits of a plan\n3:05 Personal investing rules\n3:33 What no strategy really costs\n4:11 Common investing strategies\n4:48 The best strategy is the one you stick to\n5:15 Stress test your strategy\n5:41 Quick quiz\n6:18 Recap + next episode\n\nNext episode: Your 1-page investing plan: let's write it together.\n\nZero to Investor is a free investing course for complete beginners (Season 3: The Investor Mindset, episode 32). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "The Real Reason Most People Lose Money Investing: No Plan"
    }
   },
   {
@@ -1144,18 +760,6 @@
    }
   },
   {
-   "id": "yt-long-33",
-   "ep": 33,
-   "channel": "youtube",
-   "dueAt": "2027-01-30T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP33_Your_1_Page_Investing_Plan.mp4",
-   "text": "Pension funds and professional investors all write down a plan before they invest. Yours can fit on one page. In episode 33 of Zero to Investor, we write it together, step by step, using Sam's plan as an example.\n\nWe cover why a written plan works, and the seven parts of a one-page investing plan: your goal and time horizon, your foundation, how much and how often you invest, your asset allocation and criteria, your crash rules (including the one week rule), your rebalancing rule, and when to review. Plus tips to make your plan stick. Quick quiz at the end.\n\nFill in your own plan while you watch!\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 What professionals do before investing\n0:31 Why write it down?\n0:53 Part 1: goal & time horizon\n1:19 Part 2: your foundation\n1:40 Part 3: how much & how often\n2:03 Part 4: your asset allocation\n2:40 Part 5: crash rules\n3:09 Part 6: rebalancing\n3:40 Part 7: review moments\n4:05 4 common plan mistakes\n4:44 Sam's complete plan\n5:21 Tips to make it stick\n5:42 Quick quiz\n6:18 Recap + next episode\n\nNext episode: Money goals, and why your time horizon decides everything.\n\nZero to Investor is a free investing course for complete beginners (Season 3: The Investor Mindset, episode 33). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Write Your Investing Plan in 20 Minutes (1-Page Template)"
-   }
-  },
-  {
    "id": "tt-clip-33",
    "ep": 33,
    "channel": "tiktok",
@@ -1176,18 +780,6 @@
    "youtube": {
     "type": "short",
     "title": "Write Your Investing Plan in 20 Minutes (1-Page Template) #shorts"
-   }
-  },
-  {
-   "id": "yt-long-34",
-   "ep": 34,
-   "channel": "youtube",
-   "dueAt": "2027-02-01T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP34_Money_Goals_And_Time_Horizon.mp4",
-   "text": "Two people put €10,000 into stocks. For one it's a smart move, for the other a big gamble. The difference? Their time horizon. In episode 34 of Zero to Investor, you'll learn how to set money goals and how to invest for each one.\n\nWe cover what a time horizon is, what history shows about short vs long holding periods, the bucket approach (emergency fund, short, medium and long-term goals), how to make goals specific with a monthly plan, Sam's four goals, the glide path for medium-term goals, how to prioritise when money is tight, and three common mistakes. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Same investment, different risk\n0:32 What is a time horizon?\n0:59 What history shows: time reduces risk\n1:41 The bucket approach\n2:30 Making goals specific\n2:59 Sam's four goals\n3:30 The glide path\n4:08 Not enough for every goal?\n4:46 Factor in inflation\n5:13 3 common goal mistakes\n5:44 Quick quiz\n6:24 Recap + next episode\n\nNext episode: The power of consistency, and the janitor who quietly became a multimillionaire.\n\nZero to Investor is a free investing course for complete beginners (Season 3: The Investor Mindset, episode 34). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #personalfinance",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Should You Invest Money You Need in 2 Years?"
    }
   },
   {
@@ -1214,18 +806,6 @@
    }
   },
   {
-   "id": "yt-long-35",
-   "ep": 35,
-   "channel": "youtube",
-   "dueAt": "2027-02-03T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP35_The_Power_Of_Consistency.mp4",
-   "text": "Ronald Read worked at a gas station and as a janitor, drove an old car, and left behind almost $8 million. In episode 35 of Zero to Investor, you'll learn why consistency is the most underrated superpower in investing.\n\nWe cover Ronald Read's story, intensity vs consistency, what pausing your investing really costs (Sam vs Alex), how dollar cost averaging rewards consistency, what ten years of consistent investing looks like, why consistency is so hard, how to automate it, what to do when money is tight, the identity trick, and why most growth comes in the later years. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 The janitor who left almost $8 million\n0:33 How Ronald Read did it\n0:59 Intensity vs consistency\n1:29 What pausing really costs\n2:18 The hidden advantage of buying the dips\n2:58 10 years of consistency\n3:27 Why consistency is hard\n3:56 Trick 1: automate it\n4:21 When money is tight\n4:49 See yourself as an investor\n5:19 Already stopped? Restart\n5:38 Slow, then suddenly huge\n6:02 Quick quiz\n6:39 Recap + next episode\n\nNext episode: Time in the market vs timing the market, and a famous study of five investors.\n\nZero to Investor is a free investing course for complete beginners (Season 3: The Investor Mindset, episode 35). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #personalfinance",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "The Janitor Who Left $8 Million: The Power of Consistency"
-   }
-  },
-  {
    "id": "tt-clip-35",
    "ep": 35,
    "channel": "tiktok",
@@ -1246,18 +826,6 @@
    "youtube": {
     "type": "short",
     "title": "The Janitor Who Left $8 Million: The Power of Consistency #shorts"
-   }
-  },
-  {
-   "id": "yt-long-36",
-   "ep": 36,
-   "channel": "youtube",
-   "dueAt": "2027-02-05T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP36_Time_In_The_Market_vs_Timing.mp4",
-   "text": "What if you invested at the perfect moment every year, or at the worst moment every year? In episode 36 of Zero to Investor, we look at a famous Charles Schwab study of five investors, and why time in the market beats timing the market.\n\nWe cover what market timing is and why you have to be right twice, the five investors in the study and their surprising results, why markets end the year higher much more often than lower, why the best days follow the worst, the problem with waiting for a dip, why expert forecasts are often wrong, the hidden cost of waiting in cash, lump sum vs spreading it out, and what to do instead. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Perfect timing vs the worst luck\n0:29 What is market timing?\n0:58 The study: 5 investors\n1:40 The surprising results\n2:10 Why waiting is expensive\n2:42 The best days follow the worst\n3:12 Waiting for a dip\n3:40 What about the experts?\n4:12 The quiet cost of waiting in cash\n4:46 Lump sum or spread it out?\n5:19 What to do instead\n5:48 Quick quiz\n6:26 Recap + next episode\n\nNext episode: When your portfolio drops 30%: a step by step crash plan.\n\nZero to Investor is a free investing course for complete beginners (Season 3: The Investor Mindset, episode 36). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Even the Worst Market Timer Beat This Investor"
    }
   },
   {
@@ -1284,18 +852,6 @@
    }
   },
   {
-   "id": "yt-long-37",
-   "ep": 37,
-   "channel": "youtube",
-   "dueAt": "2027-02-07T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP37_When_Your_Portfolio_Drops_30_Percent.mp4",
-   "text": "You open your app and your €10,000 is worth €7,000. If you invest for long enough, this moment will come. In episode 37 of Zero to Investor, we make a calm, step by step plan for it, while markets are calm.\n\nWe cover why big drops are normal, the one week rule, paper losses vs real losses, checking your plan, time horizon and safety net, whether you own the market or a single company, why to keep investing, rebalancing during a crash, protecting your mind from the news, handling fear, four things not to do, and the maths of recovery. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 -30%: the moment every investor faces\n0:31 Step 0: this is normal\n1:00 Step 1: don't act today\n1:21 Step 2: paper loss vs real loss\n1:52 Step 3: read your plan\n2:16 Step 4: what do you own?\n2:43 Step 5: keep investing\n3:11 Step 6: rebalance\n3:36 Step 7: protect your mind\n4:00 Handling the fear\n4:30 4 things not to do\n4:56 The maths of recovery\n5:35 Quick quiz\n6:13 Recap + next episode\n\nNext episode: Why doing nothing is the hardest strategy, and how to protect yourself from yourself.\n\nZero to Investor is a free investing course for complete beginners (Season 3: The Investor Mindset, episode 37). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Your Portfolio Dropped 30%. Here's What to Do Next"
-   }
-  },
-  {
    "id": "tt-clip-37",
    "ep": 37,
    "channel": "tiktok",
@@ -1316,18 +872,6 @@
    "youtube": {
     "type": "short",
     "title": "Your Portfolio Dropped 30%. Here's What to Do Next #shorts"
-   }
-  },
-  {
-   "id": "yt-long-38",
-   "ep": 38,
-   "channel": "youtube",
-   "dueAt": "2027-02-09T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP38_Why_Doing_Nothing_Is_Hardest.mp4",
-   "text": "In most of life, more effort means better results. In investing, more activity often means worse results. In episode 38 of Zero to Investor, you'll learn why doing nothing is so powerful, and so hard.\n\nWe cover the research showing that the most active traders earned the least, action bias and the goalkeeper penalty study, boredom, fear of missing out, the illusion of control, how investing apps keep you clicking, the shiny new thing trap, four tools to make doing nothing easier, the difference between doing nothing and neglect, what a year of smart doing nothing looks like, and Sam's three changes. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Why more effort can mean worse results\n0:32 The evidence: trading hurts\n1:06 Action bias: the goalkeeper lesson\n1:39 More enemies of doing nothing\n2:15 Apps built like games\n2:45 The shiny new thing\n3:17 4 tools to make it easier\n4:00 Doing nothing is not neglect\n4:28 A year of smart doing nothing\n4:55 What compounding needs most\n5:20 Sam's 3 changes\n5:43 Quick quiz\n6:20 Recap + next episode\n\nNext episode: How fees silently eat your money, and how 1% can cost you over €100,000.\n\nZero to Investor is a free investing course for complete beginners (Season 3: The Investor Mindset, episode 38). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Why Doing Nothing Is the Best Investing Strategy"
    }
   },
   {
@@ -1354,18 +898,6 @@
    }
   },
   {
-   "id": "yt-long-39",
-   "ep": 39,
-   "channel": "youtube",
-   "dueAt": "2027-02-11T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP39_How_Fees_Eat_Your_Money.mp4",
-   "text": "€200 a month for 40 years at 7% could grow to around €525,000. Pay 1% a year in fees, and it's around €398,000. In episode 39 of Zero to Investor, you'll learn how fees silently eat your money.\n\nWe cover why small fees matter so much (compounding, certainty and the slice of your return they take), the main types of costs, passive vs active funds and what the SPIVA reports show, Sam's comparison of an index ETF and an active fund, how much of your return different fees take, the truth about \"free\" brokers, fees on small amounts, financial advisors, how to find out what you're paying, and five ways to keep costs low. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 The €127,000 cost of 1%\n0:33 Why small fees matter so much\n1:07 The main types of costs\n1:47 Passive vs active funds\n2:24 Sam's comparison: index vs active\n3:04 How much of your return fees take\n3:27 \"Free\" brokers\n3:52 Fees on small amounts\n4:16 Financial advisors\n4:45 How to find your costs\n5:13 5 ways to keep costs low\n5:45 Quick quiz\n6:22 Recap + next episode\n\nNext episode: Lifestyle inflation: why earning more doesn't always make people richer.\n\nZero to Investor is a free investing course for complete beginners (Season 3: The Investor Mindset, episode 39). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #etf",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "How 1% in Fees Can Cost You €127,000"
-   }
-  },
-  {
    "id": "tt-clip-39",
    "ep": 39,
    "channel": "tiktok",
@@ -1386,18 +918,6 @@
    "youtube": {
     "type": "short",
     "title": "How 1% in Fees Can Cost You €127,000 #shorts"
-   }
-  },
-  {
-   "id": "yt-long-40",
-   "ep": 40,
-   "channel": "youtube",
-   "dueAt": "2027-02-13T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP40_Lifestyle_Inflation.mp4",
-   "text": "Many people earn much more at 40 than at 25, but don't feel any richer. Every raise disappeared into a slightly more expensive life. In episode 40 of Zero to Investor, you'll learn about lifestyle inflation and how to beat it.\n\nWe cover what lifestyle inflation is, why it happens (hedonic adaptation, comparison and easy payments), why your savings rate matters more than your income, how a high savings rate helps you twice, what Sam and Alex do with a raise, the warning signs, the biggest levers (housing and transport), four tools against lifestyle creep, conscious spending, what research says about money and happiness, and lifestyle debt. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 Earning more, but not richer\n0:32 What is lifestyle inflation?\n0:57 Why it happens\n1:34 Savings rate beats income\n2:18 A high savings rate helps twice\n2:47 Sam & Alex get a raise\n3:22 Warning signs\n3:47 The biggest levers\n4:10 Tools against lifestyle creep\n4:45 Conscious spending\n5:08 Money and happiness\n5:36 Lifestyle debt\n6:01 Quick quiz\n6:36 Recap + next episode\n\nNext episode: Good debt vs bad debt, and when paying off debt beats investing.\n\nZero to Investor is a free investing course for complete beginners (Season 3: The Investor Mindset, episode 40). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #personalfinance",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Why Earning More Doesn't Make You Richer (Lifestyle Inflation)"
    }
   },
   {
@@ -1424,18 +944,6 @@
    }
   },
   {
-   "id": "yt-long-41",
-   "ep": 41,
-   "channel": "youtube",
-   "dueAt": "2027-02-15T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP41_Good_Debt_vs_Bad_Debt.mp4",
-   "text": "Debt can help you buy a home or grow your income, and it can also trap you for years. €3,000 on a credit card at 20%, paying only the minimum, could take around twelve years and cost about €3,000 in interest. In episode 41 of Zero to Investor, you'll learn the difference between good and bad debt.\n\nWe cover how interest works against you, what makes debt good or bad, the minimum payment trap, the hidden risks of buy now, pay later, how to decide between paying off debt and investing, the avalanche and snowball methods, why beginners shouldn't borrow to invest, and Sam's debt plan. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 How debt helps or traps you\n0:37 How debt works\n1:01 Good debt\n1:42 Bad debt\n2:09 The minimum payment trap\n2:44 Buy now, pay later\n3:12 Pay off debt or invest?\n4:03 Avalanche vs snowball\n4:35 Borrowing to invest\n5:01 Sam's debt plan\n5:32 Quick quiz\n6:11 Recap + next episode\n\nNext episode: Your yearly portfolio check-up: a 30-minute routine to keep your plan on track.\n\nZero to Investor is a free investing course for complete beginners (Season 3: The Investor Mindset, episode 41). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #debt",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Pay Off Debt or Invest First? Good Debt vs Bad Debt"
-   }
-  },
-  {
    "id": "tt-clip-41",
    "ep": 41,
    "channel": "tiktok",
@@ -1459,18 +967,6 @@
    }
   },
   {
-   "id": "yt-long-42",
-   "ep": 42,
-   "channel": "youtube",
-   "dueAt": "2027-02-17T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP42_Your_Yearly_Portfolio_Check_Up.mp4",
-   "text": "Most people either check their portfolio every day or never at all. The sweet spot is a calm, structured check-up once a year. In episode 42 of Zero to Investor, we go through it step by step.\n\nWe cover when to do your check-up, and the eight steps: reading your plan, taking a net worth snapshot, checking your contributions and setting next year's amount, checking your asset allocation and rebalancing, checking your costs, checking your emergency fund and debts, a bit of admin, and writing down one lesson. We also cover three traps to avoid during your review. Plus Sam's check-up as an example. Quick quiz at the end.\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 The check-up most investors skip\n0:32 When to do it\n0:52 Step 1: read your plan\n1:15 Step 2: your net worth\n1:55 Step 3: your contributions\n2:25 Step 4: asset allocation & rebalancing\n2:58 Step 5: your costs\n3:21 Step 6: your safety net\n3:40 Step 7: admin\n3:58 Step 8: one lesson\n4:24 3 check-up traps\n5:13 Sam's check-up\n5:52 Quick quiz\n6:28 Recap + season finale preview\n\nNext episode: The season finale: why patience pays, and what the best long-term investors have in common.\n\nZero to Investor is a free investing course for complete beginners (Season 3: The Investor Mindset, episode 42). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #stockmarket",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "The 30-Minute Yearly Portfolio Check-Up (8 Steps)"
-   }
-  },
-  {
    "id": "tt-clip-42",
    "ep": 42,
    "channel": "tiktok",
@@ -1491,18 +987,6 @@
    "youtube": {
     "type": "short",
     "title": "The 30-Minute Yearly Portfolio Check-Up (8 Steps) #shorts"
-   }
-  },
-  {
-   "id": "yt-long-43",
-   "ep": 43,
-   "channel": "youtube",
-   "dueAt": "2027-02-19T12:00:00+01:00",
-   "video_url": "https://raw.githubusercontent.com/stijnstrating-cpu/zero-to-investor-videos/long/long/Zero_to_Investor_EP43_Patience_Pays.mp4",
-   "text": "What do the most successful long-term investors have in common? Not genius or secret tips, but patience. In the Season 3 finale of Zero to Investor, we look at the numbers behind it.\n\nWe cover how most of Warren Buffett's fortune came after his mid-60s, how a simple €200 a month can grow when you let compounding run for 40 years (and why the last decade is the biggest), Morningstar's \"Mind the Gap\" study showing investors earn less than their own funds because of bad timing, the five habits of patient investors, why boring investing works, why it's never too late to start, and how Sam and Alex are doing ten years later. Plus a recap of the whole season and a final quiz.\n\nExample returns are illustrations, not promises. Buffett figures from Morgan Housel, The Psychology of Money. Investor return gap: Morningstar, Mind the Gap 2026 (US funds and ETFs, 10 years to end of 2025).\n\nNew to investing? Start with Episode 1: What Is a Stock?\n\nCHAPTERS\n0:00 What great long-term investors share\n0:31 Buffett's secret: time\n1:11 The snowball: €200 a month for 40 years\n1:59 Why investors earn less than their funds\n2:46 5 habits of patient investors\n3:30 Boring is a feature\n3:50 Starting late? Not too late\n4:29 Sam & Alex: 10 years later\n5:14 Season 3 recap\n5:50 Final quiz\n6:29 Recap + Season 4\n\nNext episode: Season 4 is coming soon, with new topics and the same calm approach.\n\nZero to Investor is a free investing course for complete beginners (Season 3: The Investor Mindset, episode 43). New lesson every 2 days, plus a daily stock market recap Short.\n\nFor education only, not financial advice. Investing involves risk, including the possible loss of the money you invest. Do your own research.\n\n#investing #investingforbeginners #warrenbuffett",
-   "youtube": {
-    "type": "regularVideo",
-    "title": "Buffett Made Most of His Money After 65. Here's the Lesson"
    }
   },
   {

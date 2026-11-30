@@ -21,3 +21,5 @@ Buffer's free plan holds at most 10 scheduled posts per channel. `posts.json` li
 
 
 Instagram is no longer used (Stijn stopped it on 30 Nov 2026): never create Instagram posts, even if an Instagram channel is still connected in Buffer.
+
+Full YouTube episodes (long-form) are uploaded and scheduled by Stijn himself in YouTube Studio since 30 Nov 2026: never create long-form YouTube posts in Buffer.
