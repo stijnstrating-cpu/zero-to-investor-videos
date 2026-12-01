@@ -91,3 +91,49 @@ Buffer check (last 14 days): still tiny numbers. Best post = EP1 Instagram Reel 
    - Why now: countdowns that save the best for last are one of the top money formats on TikTok/Instagram this week (Volume's own tracking, not independently verified), and a countdown keeps people watching past the first seconds, which is exactly where our clips lose them. Each item is backed by a fact from an existing episode; ends on a pointer to the full lesson.
    - Hashtags: #Ranked #MoneyMyths #InvestingForBeginners #ZeroToInvestor
    - Source (format trend): https://tryvolume.app/working/money
+
+## 2026-12-01
+
+Buffer check (last 14 days): YouTube is the only channel getting traction. Best posts: EP1 YouTube Short (54 views) and the Black Friday recap Short (36 views, 2 likes, the only recap with likes). Recaps with a concrete number in the first line (S&P +5.6%, 90,000 jobs) got 19-36 YouTube views. TikTok got 0 views on every post since Nov 28, which may be worth checking in the app. Instagram Reels still lose people after about 3 s. So these ideas again open with one concrete, verified number in frame 1.
+
+### Long-form episodes (7-8 min)
+
+1. **Stocks Now Trade 23 Hours a Day: Should Beginners Care?**
+   - Hook: "On Sunday, December 6, at 9 p.m. New York time, US stocks start trading 23 hours a day."
+   - Why now: Nasdaq and NYSE Arca launch 23/5 trading on Dec 6; explains pre-market, after-hours and the new night session, the 8-9 p.m. pause, why fewer buyers and sellers mean wider spreads and bigger swings, and the 20% overnight price bands. Neutral: "more hours" is not "more reasons to trade". Not covered by EP2/EP3 (order basics). Publish Dec 3-6.
+   - Hashtags: #StockMarket #23HourTrading #Nasdaq #InvestingForBeginners #ZeroToInvestor
+   - Sources: Nasdaq, "What is 23/5 Trading?": https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading ; Simpson Thacher memo, Nov 24 2026 (sessions, price bands, liquidity risk): https://www.stblaw.com/further-developments-in-extended-trading-23-5-trading-to-begin-in-december-2026/
+
+2. **Why Some Stocks Jump 16% While the Market Moves 0.6%**
+   - Hook: "On Monday, Anthropic stock jumped 15.9%. The S&P 500 moved just 0.6%."
+   - Why now: big single-stock swings (Anthropic +15.9%, Seagate +10.6%) after an 11% index drop this month; teaches volatility, beta, the VIX "fear index", why an index swings less than its parts, and why volatility is not the same as permanent loss. No episode covers volatility or the VIX yet. No view on any stock.
+   - Hashtags: #Volatility #VIX #StockMarket #Diversification #InvestingForBeginners
+   - Source: AP, Dec 1 2026: https://www.minotdailynews.com/uncategorized/2026/12/more-gains-for-tech-stocks-send-wall-street-to-winning-streak
+
+### Shorts / TikToks (60-80 s)
+
+3. **The S&P 500 Fell 11%: Is That a Correction?** (this week's news)
+   - Hook: "This month the S&P 500 fell more than 11% below its record. Wall Street has a name for that."
+   - Why now: AP says the index briefly dropped more than 11% below its all-time high in November and is still about 6% under it; 60-second word lesson: pullback, correction (10%+), bear market (20%+), crash. Ends on "full story: EP21". Stay neutral, no "is the bottom in?".
+   - Hashtags: #StockMarketNews #Correction #SP500 #InvestingForBeginners
+   - Source: AP, Dec 1 2026: https://www.minotdailynews.com/uncategorized/2026/12/more-gains-for-tech-stocks-send-wall-street-to-winning-streak
+
+4. **The S&P 500 Doesn't Have 500 Stocks** (evergreen money fact)
+   - Hook: "The S&P 500 doesn't actually have 500 stocks."
+   - Why now: surprising, shareable "wait, what?" fact that explains share classes (Alphabet GOOGL/GOOG, Fox, News Corp: 503 stocks from 500 companies) and voting vs non-voting shares; also a natural comment bait ("so what does 500 mean?").
+   - Hashtags: #MoneyFacts #SP500 #StockMarket #InvestingForBeginners
+   - Sources: Wikipedia, List of S&P 500 companies: https://en.wikipedia.org/wiki/List_of_S%26P_500_companies ; S&P DJI Indexology blog on multiple share classes: https://www.indexologyblog.com/2014/03/30/inside-the-sp-500-multiple-share-classes/
+
+5. **The Santa Claus Rally: Real Pattern or Myth?** (seasonal money fact)
+   - Hook: "Since 1950, the S&P 500 rose in one 7-day window around New Year 78% of the time."
+   - Why now: everyone will say "Santa rally" in late December; explains the window (last 5 trading days of December + first 2 of January, named by Yale Hirsch in 1972), the 1.3% average, and the twist that it was negative two seasons in a row recently: patterns are not promises. Post around Dec 22-23.
+   - Hashtags: #SantaClausRally #MoneyFacts #StockMarket #InvestingForBeginners
+   - Sources: LPL Research, Dec 2025: https://www.lpl.com/research/blog/will-the-santa-claus-rally-spark-a-bullish-start-to-2026.html ; https://en.wikipedia.org/wiki/Santa_Claus_rally
+
+### Series / format
+
+6. **Let's Do the Math** (weekly viral-claim check)
+   - Hook: "This viral money tip says [claim]. Let's do the math."
+   - Why now: "forbid the standard advice, then prove it with math" is one of the top money formats on TikTok/Instagram this week (Volume's own tracking, not independently verified); our number-first openers are the only ones that hold viewers. Each episode takes one popular money claim, fills in the numbers live on screen, and ends with a verdict (true / half-true / false) plus the episode that explains it. Educational and neutral by design, no picks.
+   - Hashtags: #LetsDoTheMath #MoneyMyths #PersonalFinance #InvestingForBeginners #ZeroToInvestor
+   - Source (format trend): https://tryvolume.app/working/money
