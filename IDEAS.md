@@ -137,3 +137,48 @@ Buffer check (last 14 days): YouTube is the only channel getting traction. Best 
    - Why now: "forbid the standard advice, then prove it with math" is one of the top money formats on TikTok/Instagram this week (Volume's own tracking, not independently verified); our number-first openers are the only ones that hold viewers. Each episode takes one popular money claim, fills in the numbers live on screen, and ends with a verdict (true / half-true / false) plus the episode that explains it. Educational and neutral by design, no picks.
    - Hashtags: #LetsDoTheMath #MoneyMyths #PersonalFinance #InvestingForBeginners #ZeroToInvestor
    - Source (format trend): https://tryvolume.app/working/money
+
+## 2026-12-03
+
+Buffer check (last 14 days): best posts = EP1 Instagram Reel (156 views, 2.6 s avg watch), EP2 Instagram clip (96 views, 3.6 s avg watch), EP1 YouTube Short (55), and two recap Shorts at 39 YouTube views each: the Anthropic "+16%... The strange part?" recap and the Black Friday recap. A named company plus a twist in line 1 beats a plain number. TikTok is still at 0-1 views per post since Nov 28; long-form EP2 has 1 view. So the ideas below open with a concrete name or number plus a twist, and keep the first line short.
+
+### Long-form episodes (7-8 min)
+
+1. **How a Company Gets Into the S&P 500 (and Who Decides)**
+   - Hook: "On December 2, SharkNinja joined the S&P 500. The company it replaced is being bought."
+   - Why now: this week's index swap (SharkNinja in, AES out because of a takeover) plus the quarterly rebalance that takes effect before the open on Monday, Dec 21; covers the entry rules and the index committee, why index funds must buy new members, the "index effect", and what happens to your ETF when a member is taken over. Not covered by EP4/EP26. No view on any stock.
+   - Hashtags: #SP500 #IndexFunds #ETF #InvestingForBeginners #ZeroToInvestor
+   - Sources: S&P Dow Jones Indices press release, Nov 23 2026: https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600?asPDF=1 ; JorgAI (Dec 21 rebalance): https://jorgai.com/blog/triple-witching-december-18-2026
+
+2. **How to Read a Stock Chart (Without Becoming a Trader)**
+   - Hook: "That red and green chart in your app isn't a forecast. Here's what it actually tells you."
+   - Why now: one of the first things every new investor stares at, and the course hasn't covered it; our nightly recaps show a chart every day, so this doubles as a viewer guide. Covers line vs candlestick charts, time frames, volume, linear vs log scale, and why chart patterns are not predictions (neutral, no trading signals).
+   - Hashtags: #StockCharts #Candlesticks #StockMarket #InvestingForBeginners #ZeroToInvestor
+
+### Shorts / TikToks (60-80 s)
+
+3. **Oil Is Up a Third Since February. Meet Stagflation.** (this week's news)
+   - Hook: "Before the Iran war, oil was about $72 a barrel. This week it's around $95."
+   - Why now: AP on Dec 3: Brent at $95.10 (about +32% vs roughly $72 before the war began in late February) while expectations of a Fed rate hike weigh on stocks, and the jobs report lands Friday. 70-second explainer of stagflation (rising prices + slowing growth), why it puts central banks in a bind, and why nobody can time it. No forecasts.
+   - Hashtags: #Stagflation #OilPrices #Inflation #StockMarketNews #InvestingForBeginners
+   - Source: AP, Dec 3 2026: https://www.clickorlando.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/
+
+4. **Triple Witching: Wall Street's Spookiest Day, Explained** (evergreen money fact)
+   - Hook: "On Friday, December 18, three kinds of contracts expire on the same day. Wall Street calls it triple witching."
+   - Why now: weird name = curiosity click; it happens four times a year, and December's is next. Stock index futures, index options and stock options all expire; SPY trading volume on December triple witching has been above its 20-day average every year since 2012. Lesson: a volume spike is mechanics, not news about companies. Post Dec 16-17.
+   - Hashtags: #TripleWitching #MoneyFacts #StockMarket #InvestingForBeginners
+   - Source: JorgAI, Triple Witching Dec 18 2026: https://jorgai.com/blog/triple-witching-december-18-2026
+
+5. **The €100 Christmas Gift That Grows Up With Your Kid** (seasonal)
+   - Hook: "€100 given at birth, growing a hypothetical 7% a year, is about €338 by age 18."
+   - Why now: Christmas gift searches peak this month; a gift-shaped compounding lesson (time horizon beats amount) that parents and grandparents share. Say clearly that 7% is an example, not a promise, and that rules for accounts for children differ by country; no product picks. Different angle from EP13.
+   - Hashtags: #ChristmasGift #CompoundInterest #MoneyFacts #InvestingForBeginners
+   - Source: own arithmetic, 100 x 1.07^18 = 338
+
+### Series / format
+
+6. **Market Wrapped 2026: The Year in 5 Numbers** (5-part series, Dec 21-31)
+   - Hook: "Your 2026 Market Wrapped: the year in 5 numbers. Number 1 might surprise you."
+   - Why now: Wrapped-style year recaps flood feeds every December, and our best recaps are the ones built around one named event and a number. Each part = one big number of 2026 explained for beginners (e.g. the oil spike, the Fed's first hike in years, the year's biggest IPO, 23-hour trading, the November correction), ending on the course episode that explains it. Verify every number on the day it's made.
+   - Hashtags: #MarketWrapped #2026Wrapped #StockMarket #InvestingForBeginners #ZeroToInvestor
+   - Source (Wrapped timing): FOX 5 NY, Nov 20 2026: https://www.fox5ny.com/news/spotify-wrapped-2026-what-we-know
