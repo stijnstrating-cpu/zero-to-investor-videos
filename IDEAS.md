@@ -182,3 +182,48 @@ Buffer check (last 14 days): best posts = EP1 Instagram Reel (156 views, 2.6 s a
    - Why now: Wrapped-style year recaps flood feeds every December, and our best recaps are the ones built around one named event and a number. Each part = one big number of 2026 explained for beginners (e.g. the oil spike, the Fed's first hike in years, the year's biggest IPO, 23-hour trading, the November correction), ending on the course episode that explains it. Verify every number on the day it's made.
    - Hashtags: #MarketWrapped #2026Wrapped #StockMarket #InvestingForBeginners #ZeroToInvestor
    - Source (Wrapped timing): FOX 5 NY, Nov 20 2026: https://www.fox5ny.com/news/spotify-wrapped-2026-what-we-know
+
+## 2026-12-05
+
+Buffer check (last 14 days): YouTube is still the only channel with views. Best posts are unchanged: EP1 Instagram Reel (156), EP2 Instagram clip (96), EP1 YouTube Short (55), and the Black Friday and Anthropic recaps (39 and 38 YouTube views). This week's recaps (Dec 2-4) are at 0-5 views so far, but Buffer metrics can lag about a day. The Buffett tribute got 10. TikTok is at 0 views on every post since Nov 28, and YouTube 7-day views dropped from 219 to 169 (stats/history.csv). Long-form EP2 and EP3 have 4 views and 1 view. The pattern still holds: a named company plus a twist or a hard number in line 1. So every idea below opens that way.
+
+### Long-form episodes (7-8 min)
+
+1. **Is AI a Bubble? What the Dot-Com Crash Really Teaches**
+   - Hook: "The Nasdaq peaked in March 2000. It didn't close above that high again until April 2015."
+   - Why now: a WSJ report that OpenAI's annualized revenue (about $50 billion) has been flat for two months sent Nvidia down 7.81% on Dec 4, and "AI bubble" is back in the headlines. "Is AI a bubble?" was also Friday's recap question. The episode covers what a bubble is, the 2000 peak (5,048.62) to the 2002 low (1,114.11), a drop of about 78%, and the usual warning signs (valuations, debt, "this time is different"). It also explains why nobody can reliably call the top, and how diversification and time horizon protect a beginner. It's a different angle from EP21 (crash recoveries). No view on whether AI is a bubble and no stock calls.
+   - Hashtags: #AIBubble #DotCom #StockMarket #InvestingForBeginners #ZeroToInvestor
+   - Sources: AP via Phys.org, Apr 23 2015: https://phys.org/news/2015-04-years-nasdaq-recoups-losses-dot-com.amp ; Yahoo Finance live blog, Dec 4 2026: https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html
+
+2. **Your Broker Goes Bust. What Happens to Your Stocks?**
+   - Hook: "If your broker goes bankrupt, your shares don't just vanish. But one thing isn't protected at all."
+   - Why now: bitcoin fell about 14% on Dec 4 to around $45,000 after a 10% drop the day before, so "is my money safe on this platform?" is a live beginner fear, and many viewers just opened their first account after EP3. The episode covers why your shares are held separately from the broker's own money, how US SIPC coverage works (up to $500,000, including $250,000 cash), that Europe has its own compensation schemes (check your country), and the big exceptions: market losses, bad advice and crypto that isn't a security are not covered. No platform recommendations.
+   - Hashtags: #InvestorProtection #SIPC #Broker #InvestingForBeginners #ZeroToInvestor
+   - Sources: SIPC, What SIPC Protects: https://sipc.org/for-investors/what-sipc-protects ; Yahoo Finance live blog, Dec 4 2026: https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html
+
+### Shorts / TikToks (60-80 s)
+
+3. **OpenAI's Sales Went Flat. Nvidia Lost 7.8% in a Day** (this week's news)
+   - Hook: "OpenAI's sales went flat for two months. Nvidia lost 7.8% in one day."
+   - Why now: this was Friday's biggest story (S&P 500 -1.47%, Nasdaq -2.37%). The short teaches how one big customer's numbers ripple through suppliers: chipmakers sell to AI companies, so investors read a customer's revenue as a signal about future chip orders. It also covers what "annualized revenue" means and why that makes an index with heavy weights in a few companies swing. Neutral: no view on Nvidia or AI.
+   - Hashtags: #Nvidia #OpenAI #StockMarketNews #InvestingForBeginners
+   - Source: Yahoo Finance live blog, Dec 4 2026: https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html
+
+4. **Lose 50%? You Now Need +100% Just to Break Even** (evergreen money fact)
+   - Hook: "If your investment drops 50%, it has to double just to get back to even."
+   - Why now: a simple "wait, what?" math fact that people share and argue about in the comments, and timely after a week of double-digit drops (bitcoin, several AI stocks). On screen: €1,000 → €500 needs +100%; -20% needs +25%; -80% needs +400%. The lesson: avoiding huge losses matters, which is why diversification beats all-in bets. Ends on "full story: EP37".
+   - Hashtags: #MoneyFacts #LetsDoTheMath #Diversification #InvestingForBeginners
+   - Source: own arithmetic (gain needed = 1 / (1 - loss) - 1)
+
+5. **Why Investors Sell Their Losers Before December 31** (seasonal)
+   - Hook: "Losing money on a stock can lower your US tax bill, by up to $3,000 a year."
+   - Why now: December is when US investors do "tax-loss harvesting", which can push already-weak stocks lower near year-end. A first-time investor will hear the term and not know it. The short explains capital losses offsetting gains, the $3,000 limit on deducting extra losses against other income ($1,500 married filing separately) and carryover to later years, and flags the wash sale rule (no buying the same thing straight back). Say clearly that this is the US rule and other countries differ. Not tax advice. Post Dec 14-21.
+   - Hashtags: #TaxLossHarvesting #MoneyFacts #Taxes #InvestingForBeginners
+   - Source: IRS Topic No. 409, Capital gains and losses: https://www.irs.gov/taxtopics/tc409
+
+### Series / format
+
+6. **Headline Translator: Scary Market News in 60 Seconds**
+   - Hook: "Today's headline: '[Nvidia sinks 8%]'. Here's what it actually means for you."
+   - Why now: our only recaps that get views open with a named company and a twist, and this week's news was full of scary headlines (AI sell-off, bitcoin crash, jobs falling, a Fed hike expected Dec 9). Each episode puts one real headline on screen, then gives three beats: what happened, why it happened, and what it means for someone with a broad index fund (usually much less than the headline suggests). It ends on the course episode that explains the concept. It can be cut from the nightly recap research, so it adds no new research work. Educational and neutral by design: no predictions, no "buy the dip".
+   - Hashtags: #HeadlineTranslator #StockMarketNews #FinancialLiteracy #InvestingForBeginners #ZeroToInvestor
