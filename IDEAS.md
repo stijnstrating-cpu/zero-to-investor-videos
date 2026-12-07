@@ -227,3 +227,49 @@ Buffer check (last 14 days): YouTube is still the only channel with views. Best 
    - Hook: "Today's headline: '[Nvidia sinks 8%]'. Here's what it actually means for you."
    - Why now: our only recaps that get views open with a named company and a twist, and this week's news was full of scary headlines (AI sell-off, bitcoin crash, jobs falling, a Fed hike expected Dec 9). Each episode puts one real headline on screen, then gives three beats: what happened, why it happened, and what it means for someone with a broad index fund (usually much less than the headline suggests). It ends on the course episode that explains the concept. It can be cut from the nightly recap research, so it adds no new research work. Educational and neutral by design: no predictions, no "buy the dip".
    - Hashtags: #HeadlineTranslator #StockMarketNews #FinancialLiteracy #InvestingForBeginners #ZeroToInvestor
+
+## 2026-12-07
+
+Buffer check (last 14 days): the ranking hasn't changed. Top posts are the EP1 Instagram Reel (156 views), the EP2 Instagram clip (96), the EP1 YouTube Short (56), and the Black Friday and Anthropic recaps (39 and 38). Every post from Dec 2 onward is at 0-6 views, and all TikTok posts since Nov 28 are at 0. YouTube 7-day views fell from 219 (Dec 4) to 92 (stats/history.csv). The posts that worked were either pure "from zero" basics or a named company with a twist. So this batch mixes big evergreen beginner questions with named-company and number-first hooks.
+
+### Long-form episodes (7-8 min)
+
+1. **The 4% Rule: How Much Do You Need to Stop Working?**
+   - Hook: "Want €40,000 a year from your investments? A famous 1994 rule of thumb says you'd need about €1 million."
+   - Why now: "How much do I need to retire / live off my investments?" is one of the most-searched money questions, and nothing in the course covers it yet. The episode covers William Bengen's October 1994 study (withdraw 4% in year one, then adjust for inflation), the 1968 "worst case" retiree whose money lasted 30 years, the simple math (yearly spending x 25), and why Bengen himself later raised the figure to 4.7%. It also covers what the rule doesn't promise: the 30-year horizon, sequence risk, and fees. It's a rule of thumb, not a plan or advice.
+   - Hashtags: #4PercentRule #FinancialIndependence #Retirement #InvestingForBeginners #ZeroToInvestor
+   - Source: Wikipedia, William Bengen: https://en.wikipedia.org/wiki/William_Bengen ; €1M = €40,000 / 0.04 (own arithmetic)
+
+2. **401(k), IRA, Roth: The Tax Breaks Beginners Miss**
+   - Hook: "In 2027, Americans can put up to $25,500 into a 401(k), before income tax."
+   - Why now: the IRS announced the 2027 limits on Nov 12, and late December is when people plan next year's contributions. The episode explains what a tax-advantaged account is, traditional (tax break now) vs Roth (tax-free later), and the employer match. It covers the 2027 limits: 401(k) $25,500 (up from $24,500), catch-up $8,500 at 50+, $11,750 at ages 60-63, and the IRA staying at $7,500. It ends by noting that other countries have their own versions, so viewers should check theirs. US rules only, not tax advice.
+   - Hashtags: #401k #RothIRA #Retirement #InvestingForBeginners #ZeroToInvestor
+   - Source: IRS IR-2026-136: https://irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500
+
+### Shorts / TikToks (60-80 s)
+
+3. **'Worst November Since 2008.' The S&P Fell Just 3.1%** (this week's news)
+   - Hook: "The S&P 500 just had its worst November since 2008. It fell 3.1%."
+   - Why now: "worst since 2008" was everywhere last week and sounds like a crash. The short puts it in context: November 2026 was -3.10% (7,580.07 → 7,344.73), while November 2008 was -7.48%. It teaches how to read "worst X since Y" headlines (the comparison is the same calendar month, not all months) and how to check the actual percentage. It's the same lesson as the Headline Translator format, so it could be that series' pilot. Neutral, no predictions.
+   - Hashtags: #StockMarketNews #SP500 #MoneyFacts #InvestingForBeginners
+   - Source: 24/7 Wall St, Dec 1 2026: https://247wallst.com/investing/2026/12/01/its-official-the-sp-500-just-had-its-worst-november-since-2008/
+
+4. **Government Shutdown Friday? What Stocks Did Before** (this week's news)
+   - Hook: "The US government could shut down on Friday. In 22 past shutdowns, the S&P 500 rose 0.3% on average."
+   - Why now: federal funding runs out Dec 11, which would be the third lapse this year. The short explains what a shutdown is (non-essential agencies stop, workers are furloughed) and what it can delay for investors (economic data like the jobs report, IPO paperwork). It also covers why markets have mostly shrugged shutdowns off: the 22 shutdowns since 1976 averaged +0.3% during the shutdown and +13% over the following 12 months (Carson Group). Add the caveat that past averages don't predict this one. Post Wed-Thu.
+   - Hashtags: #GovernmentShutdown #StockMarketNews #Economy #InvestingForBeginners
+   - Sources: Newsweek, Nov 30 2026: https://newsweek.com/us-government-shutdown-december-deadline-12778991 ; CBS News (Carson Group data): https://www.cbsnews.com/news/2025-government-shutdown-stock-market
+
+5. **Southwest's Ticker Is LUV: Stock Symbols Explained** (evergreen money fact)
+   - Hook: "Southwest Airlines' stock symbol is LUV. Ford's is just one letter: F."
+   - Why now: a fun "wait, really?" fact that teaches a beginner basic (what a ticker is and how to look one up so you buy the right thing). On screen: LUV (Southwest, after its Love Field hub), BUD (AB InBev), WOOF (Petco), FUN (Six Flags), plus the single-letter club F (Ford), T (AT&T) and V (Visa since 2008). Tickers were kept short to save space on 1867-era ticker tape. Ends with "comment the funniest ticker you know" for engagement.
+   - Hashtags: #MoneyFacts #StockTicker #FunFacts #InvestingForBeginners
+   - Source: Wikipedia, Ticker symbol: https://en.wikipedia.org/wiki/Ticker_symbol
+
+### Series / format
+
+6. **How They Make Money** (named-company business breakdowns, 60-80 s)
+   - Pilot: "How Costco Really Makes Money (It's the Membership)". Hook: "Last quarter, Costco earned $1.85 billion just from membership fees."
+   - Why now: our best non-course posts open with a named company, and the course already teaches revenue vs profit (EP5). Each episode picks one famous company and explains its business model in three beats: what it sells, where the profit really comes from, and one number to watch. Pilot timing: Costco reports Thursday Dec 10 after the close. In fiscal Q4 2026, membership fee income was $1.849B (+7.3%) against $2.998B net income. Be clear that fees are revenue, not profit, so the comparison is a rough guide. Next candidates should follow earnings dates. Purely educational: no view on whether the stock is a buy.
+   - Hashtags: #HowTheyMakeMoney #Costco #BusinessModel #InvestingForBeginners #ZeroToInvestor
+   - Sources: The Shelby Report, Oct 4 2026: https://theshelbyreport.com/2026/10/04/costco-q4-comp-sales-up-9-4-fy26-net-sales-hit-297-2b/ ; StockTitan earnings calendar, week of Dec 7: https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026
